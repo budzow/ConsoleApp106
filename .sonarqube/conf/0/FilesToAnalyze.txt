@@ -1,0 +1,3 @@
+﻿C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\Program.cs
+C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\Properties\AssemblyInfo.cs
+C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\App.config

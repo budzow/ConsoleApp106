@@ -1,0 +1,1511 @@
+
+C:\Users\michal\source\repos\ConsoleApp106>rem dotnet sonarscanner begin /k:"ConsoleApp105" /d:sonar.host.url=http://l:20255 /d:sonar.cs.vscoveragexml.reportsPaths=coverage.xml /d:sonar.verbose=true 
+
+C:\Users\michal\source\repos\ConsoleApp106>"C:\sonar-scanner-11.0.0.126294-net-framework\SonarScanner.MSBuild.exe" begin /k:"ConsoleApp106" /d:sonar.host.url=http://l:20261 /d:sonar.cs.vscoveragexml.reportsPaths=coverage.xml /d:sonar.verbose=true /d:sonar.test.exclusions=**/*.* 
+SonarScanner for .NET 11.0
+Using the .NET Framework version of the Scanner for .NET
+Default properties file was found at C:\sonar-scanner-11.0.0.126294-net-framework\SonarQube.Analysis.xml
+Loading analysis properties from C:\sonar-scanner-11.0.0.126294-net-framework\SonarQube.Analysis.xml
+sonar.verbose=true was specified - setting the log verbosity to 'Debug'
+Pre-processing started.
+Preparing working directories...
+Using environment variables to determine the download directory...
+11:27:07.99  Loading analysis properties from C:\sonar-scanner-11.0.0.126294-net-framework\SonarQube.Analysis.xml
+11:27:08.012  Server Url: http://l:20261
+11:27:08.012  Api Url: http://l:20261/api/v2
+11:27:08.012  Is SonarCloud: False
+11:27:08.017  No truststore provided; attempting to use the default location.
+11:27:08.018  No truststore found at the default location; proceeding without a truststore.
+11:27:08.03  sonar.verbose=true was specified - setting the log verbosity to 'Debug'
+11:27:08.035  Updating build integration targets...
+11:27:08.04  The file SonarQube.Integration.ImportBefore.targets is up to date at C:\Users\michal\AppData\Local\Microsoft\MSBuild\4.0\Microsoft.Common.targets\ImportBefore
+11:27:08.042  The file SonarQube.Integration.ImportBefore.targets is up to date at C:\Users\michal\AppData\Local\Microsoft\MSBuild\10.0\Microsoft.Common.targets\ImportBefore
+11:27:08.043  The file SonarQube.Integration.ImportBefore.targets is up to date at C:\Users\michal\AppData\Local\Microsoft\MSBuild\11.0\Microsoft.Common.targets\ImportBefore
+11:27:08.044  The file SonarQube.Integration.ImportBefore.targets is up to date at C:\Users\michal\AppData\Local\Microsoft\MSBuild\12.0\Microsoft.Common.targets\ImportBefore
+11:27:08.045  The file SonarQube.Integration.ImportBefore.targets is up to date at C:\Users\michal\AppData\Local\Microsoft\MSBuild\14.0\Microsoft.Common.targets\ImportBefore
+11:27:08.046  The file SonarQube.Integration.ImportBefore.targets is up to date at C:\Users\michal\AppData\Local\Microsoft\MSBuild\15.0\Microsoft.Common.targets\ImportBefore
+11:27:08.047  The file SonarQube.Integration.ImportBefore.targets is up to date at C:\Users\michal\AppData\Local\Microsoft\MSBuild\Current\Microsoft.Common.targets\ImportBefore
+11:27:08.054  Installed SonarQube.Integration.targets to C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\bin\targets
+11:27:08.054  Creating config and output folders...
+11:27:08.055  Creating directory: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf
+11:27:08.056  Creating directory: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out
+11:27:08.127  Downloading from http://l:20261/api/settings/values?component=unknown...
+11:27:08.243  Response received from http://l:20261/api/settings/values?component=unknown...
+11:27:08.245  Fetching server version...
+11:27:08.249  Downloading from http://l:20261/api/v2/analysis/version...
+11:27:08.253  Response received from http://l:20261/api/v2/analysis/version...
+11:27:08.264  Using SonarQube v2026.1.0.118544.
+11:27:08.265  Checking if the server version is supported...
+11:27:08.275  Checking validity of server license...
+11:27:08.276  Downloading from http://l:20261/api/editions/is_valid_license...
+11:27:08.323  Response received from http://l:20261/api/editions/is_valid_license...
+11:27:08.363  JreResolver: Resolving JRE path.
+11:27:08.367  Downloading from http://l:20261/api/v2/analysis/jres?os=windows&arch=x64...
+11:27:08.373  Response received from http://l:20261/api/v2/analysis/jres?os=windows&arch=x64...
+11:27:08.557  JreResolver: Cache hit 'C:\Users\michal\.sonar\cache\39c5e23f3ce4d420663afba8ffde28034b72e2b3e240943dc2321bc1f912eef9\OpenJDK21U-jre_x64_windows_hotspot_21.0.9_10.zip_extracted\jdk-21.0.9+10-jre/bin/java.exe'.
+11:27:08.559  EngineResolver: Resolving Scanner Engine path.
+11:27:08.562  Downloading from http://l:20261/api/v2/analysis/engine...
+11:27:08.568  Response received from http://l:20261/api/v2/analysis/engine...
+11:27:08.573  The file was already downloaded from the server and stored at 'C:\Users\michal\.sonar\cache\c0b77b6b16d2ffb733c3cabbfdbc78c27a98f10497594a4aa4e35d62ed7ce39c\scanner-datacenter-2026.1.0.118544-all.jar'.
+11:27:08.672  The checksum of the downloaded file is 'c0b77b6b16d2ffb733c3cabbfdbc78c27a98f10497594a4aa4e35d62ed7ce39c' and the expected checksum is 'c0b77b6b16d2ffb733c3cabbfdbc78c27a98f10497594a4aa4e35d62ed7ce39c'.
+11:27:08.673  EngineResolver: Cache hit 'C:\Users\michal\.sonar\cache\c0b77b6b16d2ffb733c3cabbfdbc78c27a98f10497594a4aa4e35d62ed7ce39c\scanner-datacenter-2026.1.0.118544-all.jar'.
+11:27:08.676  Fetching analysis configuration settings...
+11:27:08.68  Fetching properties for project 'ConsoleApp106'...
+11:27:08.681  Downloading from http://l:20261/api/settings/values?component=ConsoleApp106...
+11:27:08.708  Response received from http://l:20261/api/settings/values?component=ConsoleApp106...
+11:27:08.723  Downloading from http://l:20261/api/languages/list...
+11:27:08.727  Response received from http://l:20261/api/languages/list...
+11:27:08.729  Fetching quality profile for project 'ConsoleApp106'...
+11:27:08.73  Downloading from http://l:20261/api/qualityprofiles/search?project=ConsoleApp106...
+11:27:08.796  Response received from http://l:20261/api/qualityprofiles/search?project=ConsoleApp106...
+11:27:08.805  Fetching rules for quality profile 'b6ccab79-fc57-4976-9f3a-e199e4af57eb'...
+11:27:08.806  Downloading from http://l:20261/api/rules/search?f=repo,name,severity,lang,internalKey,templateKey,params,actives&ps=500&qprofile=b6ccab79-fc57-4976-9f3a-e199e4af57eb&p=1...
+11:27:09.472  Response received from http://l:20261/api/rules/search?f=repo,name,severity,lang,internalKey,templateKey,params,actives&ps=500&qprofile=b6ccab79-fc57-4976-9f3a-e199e4af57eb&p=1...
+11:27:09.486  Local analyzer cache: C:\Users\michal\AppData\Local\Temp\.sonarqube\resources
+11:27:09.489  Writing Roslyn generated ruleset to C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\Sonar-cs.ruleset...
+11:27:09.499  Writing Roslyn generated ruleset to C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\Sonar-cs-none.ruleset...
+11:27:09.505  Provisioning analyzer assemblies for cs...
+11:27:09.506  Installing required Roslyn analyzers...
+11:27:09.507  Processing plugin: securitycsharpfrontend version 11.15.0.42969
+11:27:09.517  Cache hit: using plugin files from C:\Users\michal\AppData\Local\Temp\.sonarqube\resources\54
+11:27:09.518  Processing plugin: csharpenterprise version 10.18.0.131500
+11:27:09.519  Cache hit: using plugin files from C:\Users\michal\AppData\Local\Temp\.sonarqube\resources\55
+11:27:09.523  Writing Roslyn analyzer additional file to C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\cs\SonarLint.xml...
+11:27:09.526  Fetching quality profile for project 'ConsoleApp106'...
+11:27:09.526  Downloading from http://l:20261/api/qualityprofiles/search?project=ConsoleApp106...
+11:27:09.559  Response received from http://l:20261/api/qualityprofiles/search?project=ConsoleApp106...
+11:27:09.559  Fetching rules for quality profile '0a7f180c-4754-41d1-b1f0-d8892e4ec69f'...
+11:27:09.56  Downloading from http://l:20261/api/rules/search?f=repo,name,severity,lang,internalKey,templateKey,params,actives&ps=500&qprofile=0a7f180c-4754-41d1-b1f0-d8892e4ec69f&p=1...
+11:27:09.736  Response received from http://l:20261/api/rules/search?f=repo,name,severity,lang,internalKey,templateKey,params,actives&ps=500&qprofile=0a7f180c-4754-41d1-b1f0-d8892e4ec69f&p=1...
+11:27:09.742  Local analyzer cache: C:\Users\michal\AppData\Local\Temp\.sonarqube\resources
+11:27:09.743  Writing Roslyn generated ruleset to C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\Sonar-vbnet.ruleset...
+11:27:09.745  Writing Roslyn generated ruleset to C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\Sonar-vbnet-none.ruleset...
+11:27:09.748  Provisioning analyzer assemblies for vbnet...
+11:27:09.748  Installing required Roslyn analyzers...
+11:27:09.748  Processing plugin: securityvbnetfrontend version 11.15.0.42969
+11:27:09.75  Cache hit: using plugin files from C:\Users\michal\AppData\Local\Temp\.sonarqube\resources\56
+11:27:09.75  Processing plugin: vbnetenterprise version 10.18.0.131500
+11:27:09.754  Cache hit: using plugin files from C:\Users\michal\AppData\Local\Temp\.sonarqube\resources\57
+11:27:09.756  Writing Roslyn analyzer additional file to C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\vbnet\SonarLint.xml...
+11:27:09.761  Processing analysis cache
+11:27:09.764  Incremental PR analysis: Base branch parameter was not provided.
+11:27:09.765  Cache data is empty. A full analysis will be performed.
+11:27:09.822  Pre-processing succeeded.
+
+C:\Users\michal\source\repos\ConsoleApp106>rem /d:sonar.dotnet.excludeTestProjects=true 
+
+C:\Users\michal\source\repos\ConsoleApp106>rem "C:\Program Files (x86)\Microsoft Visual Studio\2017\BuildTools\MSBuild\15.0\Bin\MSBuild.exe" /t:rebuild -v:n 
+
+C:\Users\michal\source\repos\ConsoleApp106>rem msbuild ConsoleApp100\ConsoleApp100.csproj /t:Compile /p:SelectedFile=ConsoleApp100\A.cs 
+
+C:\Users\michal\source\repos\ConsoleApp106>rem dotnet sonarscanner end 
+
+C:\Users\michal\source\repos\ConsoleApp106>MSBuild.exe /t:rebuild -v:n 
+MSBuild version 17.14.23+b0019275e for .NET Framework
+Build started 2/17/2026 11:27:10 AM.
+
+Project "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106.sln" on node 1 (rebuild target(s)).
+ValidateSolutionConfiguration:
+  Building solution configuration "Debug|Any CPU".
+Project "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106.sln" (1) is building "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\ConsoleApp106.csproj" (2) on node 1 (Rebuild target(s)).
+CoreClean:
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\bin\Debug\ConsoleApp106.exe.config".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\bin\Debug\ConsoleApp106.exe".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\bin\Debug\ConsoleApp106.pdb".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\obj\Debug\ConsoleApp106.csproj.AssemblyReference.cache".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\obj\Debug\ConsoleApp106.csproj.CoreCompileInputs.cache".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\obj\Debug\ConsoleApp106.exe".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\obj\Debug\ConsoleApp106.pdb".
+GenerateTargetFrameworkMonikerAttribute:
+Skipping target "GenerateTargetFrameworkMonikerAttribute" because all output files are up-to-date with respect to the input files.
+SonarCategoriseProject:
+  Sonar: (ConsoleApp106.csproj) Categorizing project as test or product code...
+  Sonar: (ConsoleApp106.csproj) categorized as MAIN project (production code).
+SonarCreateProjectSpecificDirs:
+  Creating directory "C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\0".
+SonarWriteFilesToAnalyze:
+  Sonar: (ConsoleApp106.csproj) Number of files to analyse: 3. The list of files to be analyzed is in C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\0\FilesToAnalyze.txt.
+SetRoslynCodeAnalysisProperties:
+  Sonar: (ConsoleApp106.csproj) Analysis configured successfully with C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\0\SonarProjectConfig.xml.
+SonarQubeImportBeforeInfo:
+  Sonar: (ConsoleApp106) SonarQube.Integration.ImportBefore.targets was loaded
+CoreCompile:
+  C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\Roslyn\csc.exe /noconfig /nowarn:1701,1702 /fullpaths /nostdlib+ /platform:anycpu32bitpreferred /errorreport:prompt /warn:4 /define:DEBUG;TRACE /highentropyva+ /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Microsoft.CSharp.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\mscorlib.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Core.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Data.DataSetExtensions.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Data.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Net.Http.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Xml.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Xml.Linq.dll" /debug+ /debug:full /filealign:512 /optimize- /out:obj\Debug\ConsoleApp106.exe /ruleset:C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\Sonar-cs.ruleset /errorlog:C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\0\Issues.json /subsystemversion:6.00 /target:exe /warnaserror- /utf8output /deterministic+ /langversion:7.3 /analyzer:C:\Users\michal\AppData\Local\Temp\.sonarqube\resources\54\SonarAnalyzer.Security.CSharp.dll /analyzer:C:\Users\michal\AppData\Local\Temp\.sonarqube\resources\55\SonarAnalyzer.CSharp.dll /analyzer:C:\Users\michal\AppData\Local\Temp\.sonarqube\resources\55\SonarAnalyzer.Enterprise.CSharp.dll /additionalfile:C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\cs\SonarLint.xml /additionalfile:C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\0\SonarProjectConfig.xml /additionalfile:C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\0\ProjectOutFolderPath.txt Program.cs Properties\AssemblyInfo.cs "obj\Debug\.NETFramework,Version=v4.7.2.AssemblyAttributes.cs"
+C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\Program.cs(9,20): warning S1118: Add a 'protected' constructor or the 'static' keyword to the class declaration. (https://rules.sonarsource.com/csharp/RSPEC-1118) [C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\ConsoleApp106.csproj]
+C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\Program.cs(11,21): warning S1186: Add a nested comment explaining why this method is empty, throw a 'NotSupportedException' or complete the implementation. (https://rules.sonarsource.com/csharp/RSPEC-1186) [C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\ConsoleApp106.csproj]
+  CompilerServer: server - server processed compilation - ConsoleApp106
+_CopyAppConfigFile:
+  Copying file from "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\App.config" to "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\bin\Debug\ConsoleApp106.exe.config".
+CopyFilesToOutputDirectory:
+  Copying file from "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\obj\Debug\ConsoleApp106.exe" to "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\bin\Debug\ConsoleApp106.exe".
+  ConsoleApp106 -> C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\bin\Debug\ConsoleApp106.exe
+  Copying file from "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\obj\Debug\ConsoleApp106.pdb" to "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\bin\Debug\ConsoleApp106.pdb".
+SonarWriteProjectData:
+  Sonar: (ConsoleApp106.csproj) Project processed successfully
+Done Building Project "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\ConsoleApp106.csproj" (Rebuild target(s)).
+Project "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106.sln" (1) is building "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\ConsoleApp106Test.csproj" (3) on node 1 (Rebuild target(s)).
+CoreClean:
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\Microsoft.TestPlatform.AdapterUtilities.dll".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\ConsoleApp106Test.dll".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\ConsoleApp106Test.pdb".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\obj\Debug\ConsoleApp106Test.csproj.AssemblyReference.cache".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\obj\Debug\ConsoleApp106Test.csproj.CoreCompileInputs.cache".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\obj\Debug\ConsoleA.5A0AE76B.Up2Date".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\obj\Debug\ConsoleApp106Test.dll".
+  Deleting file "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\obj\Debug\ConsoleApp106Test.pdb".
+GenerateTargetFrameworkMonikerAttribute:
+Skipping target "GenerateTargetFrameworkMonikerAttribute" because all output files are up-to-date with respect to the input files.
+SonarCategoriseProject:
+  Sonar: (ConsoleApp106Test.csproj) Categorizing project as test or product code...
+  Sonar: (ConsoleApp106Test.csproj) project has the MSTest project type guid -> test project.
+  Sonar: (ConsoleApp106Test.csproj) categorized as TEST project (test code).
+SonarCreateProjectSpecificDirs:
+  Creating directory "C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\1".
+SonarWriteFilesToAnalyze:
+  Sonar: (ConsoleApp106Test.csproj) Number of files to analyse: 7. The list of files to be analyzed is in C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\1\FilesToAnalyze.txt.
+SetRoslynCodeAnalysisProperties:
+  Sonar: (ConsoleApp106Test.csproj) Analysis configured successfully with C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\1\SonarProjectConfig.xml.
+SonarQubeImportBeforeInfo:
+  Sonar: (ConsoleApp106Test) SonarQube.Integration.ImportBefore.targets was loaded
+CoreCompile:
+  C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\Roslyn\csc.exe /noconfig /nowarn:1701,1702 /fullpaths /nostdlib+ /errorreport:prompt /warn:4 /define:DEBUG;TRACE /highentropyva+ /reference:C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\Microsoft.VisualStudio.TestPlatform.TestFramework.dll /reference:C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\mscorlib.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.Core.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\Microsoft.Win32.Primitives.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\netstandard.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.AppContext.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Collections.Concurrent.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Collections.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Collections.NonGeneric.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Collections.Specialized.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.ComponentModel.Annotations.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.ComponentModel.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.ComponentModel.EventBasedAsync.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.ComponentModel.Primitives.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.ComponentModel.TypeConverter.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Console.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Data.Common.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Diagnostics.Contracts.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Diagnostics.Debug.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Diagnostics.FileVersionInfo.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Diagnostics.Process.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Diagnostics.StackTrace.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Diagnostics.TextWriterTraceListener.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Diagnostics.Tools.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Diagnostics.TraceSource.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Drawing.Primitives.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Dynamic.Runtime.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Globalization.Calendars.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Globalization.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Globalization.Extensions.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.IO.Compression.ZipFile.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.IO.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.IO.FileSystem.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.IO.FileSystem.DriveInfo.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.IO.FileSystem.Primitives.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.IO.FileSystem.Watcher.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.IO.IsolatedStorage.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.IO.MemoryMappedFiles.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.IO.Pipes.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.IO.UnmanagedMemoryStream.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Linq.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Linq.Expressions.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Linq.Parallel.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Linq.Queryable.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Net.Http.Rtc.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Net.NameResolution.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Net.NetworkInformation.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Net.Ping.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Net.Primitives.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Net.Requests.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Net.Security.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Net.Sockets.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Net.WebHeaderCollection.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Net.WebSockets.Client.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Net.WebSockets.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.ObjectModel.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Reflection.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Reflection.Emit.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Reflection.Emit.ILGeneration.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Reflection.Emit.Lightweight.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Reflection.Extensions.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Reflection.Primitives.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Resources.Reader.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Resources.ResourceManager.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Resources.Writer.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Runtime.CompilerServices.VisualC.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Runtime.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Runtime.Extensions.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Runtime.Handles.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Runtime.InteropServices.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Runtime.InteropServices.RuntimeInformation.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Runtime.Numerics.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Runtime.Serialization.Formatters.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Runtime.Serialization.Json.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Runtime.Serialization.Primitives.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Runtime.Serialization.Xml.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Security.Claims.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Security.Cryptography.Algorithms.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Security.Cryptography.Csp.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Security.Cryptography.Encoding.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Security.Cryptography.Primitives.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Security.Cryptography.X509Certificates.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Security.Principal.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Security.SecureString.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.ServiceModel.Duplex.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.ServiceModel.Http.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.ServiceModel.NetTcp.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.ServiceModel.Primitives.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.ServiceModel.Security.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Text.Encoding.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Text.Encoding.Extensions.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Text.RegularExpressions.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Threading.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Threading.Overlapped.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Threading.Tasks.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Threading.Tasks.Parallel.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Threading.Thread.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Threading.ThreadPool.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Threading.Timer.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.ValueTuple.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Xml.ReaderWriter.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Xml.XDocument.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Xml.XmlDocument.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Xml.XmlSerializer.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Xml.XPath.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\Facades\System.Xml.XPath.XDocument.dll" /debug+ /debug:full /filealign:512 /optimize- /out:obj\Debug\ConsoleApp106Test.dll /ruleset:C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\Sonar-cs.ruleset /errorlog:C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\1\Issues.json /subsystemversion:6.00 /target:library /warnaserror- /utf8output /langversion:7.3 /analyzer:C:\Users\michal\AppData\Local\Temp\.sonarqube\resources\54\SonarAnalyzer.Security.CSharp.dll /analyzer:C:\Users\michal\AppData\Local\Temp\.sonarqube\resources\55\SonarAnalyzer.CSharp.dll /analyzer:C:\Users\michal\AppData\Local\Temp\.sonarqube\resources\55\SonarAnalyzer.Enterprise.CSharp.dll /additionalfile:C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\cs\SonarLint.xml /additionalfile:C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\1\SonarProjectConfig.xml /additionalfile:C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\1\ProjectOutFolderPath.txt UnitTest1.cs Properties\AssemblyInfo.cs "obj\Debug\.NETFramework,Version=v4.7.2.AssemblyAttributes.cs"
+C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\UnitTest1.cs(12,17): warning CS0168: The variable 'p' is declared but never used [C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\ConsoleApp106Test.csproj]
+C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\UnitTest1.cs(13,17): warning CS0168: The variable 'c' is declared but never used [C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\ConsoleApp106Test.csproj]
+C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\UnitTest1.cs(10,21): warning S2699: Add at least one assertion to this test case. (https://rules.sonarsource.com/csharp/RSPEC-2699) [C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\ConsoleApp106Test.csproj]
+  CompilerServer: server - server processed compilation - ConsoleApp106Test
+_CopyFilesMarkedCopyLocal:
+  Copying file from "C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\Microsoft.VisualStudio.TestPlatform.TestFramework.dll" to "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll".
+  Copying file from "C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\Microsoft.VisualStudio.TestPlatform.TestFramework.xml" to "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml".
+  Copying file from "C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml" to "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml".
+  Copying file from "C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll" to "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll".
+  Creating "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\obj\Debug\ConsoleA.5A0AE76B.Up2Date" because "AlwaysCreate" was specified.
+  Touching "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\obj\Debug\ConsoleA.5A0AE76B.Up2Date".
+_CopyOutOfDateSourceItemsToOutputDirectory:
+  Copying file from "C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll" to "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll".
+  Copying file from "C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll" to "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll".
+  Copying file from "C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\Microsoft.TestPlatform.AdapterUtilities.dll" to "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\Microsoft.TestPlatform.AdapterUtilities.dll".
+  Copying file from "C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll" to "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll".
+CopyFilesToOutputDirectory:
+  Copying file from "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\obj\Debug\ConsoleApp106Test.dll" to "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\ConsoleApp106Test.dll".
+  ConsoleApp106Test -> C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\ConsoleApp106Test.dll
+  Copying file from "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\obj\Debug\ConsoleApp106Test.pdb" to "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug\ConsoleApp106Test.pdb".
+SonarWriteProjectData:
+  Sonar: (ConsoleApp106Test.csproj) Project processed successfully
+Done Building Project "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\ConsoleApp106Test.csproj" (Rebuild target(s)).
+Done Building Project "C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106.sln" (rebuild target(s)).
+
+Build succeeded.
+
+"C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106.sln" (rebuild target) (1) ->
+"C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\ConsoleApp106.csproj" (Rebuild target) (2) ->
+(CoreCompile target) -> 
+  C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\Program.cs(9,20): warning S1118: Add a 'protected' constructor or the 'static' keyword to the class declaration. (https://rules.sonarsource.com/csharp/RSPEC-1118) [C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\ConsoleApp106.csproj]
+  C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\Program.cs(11,21): warning S1186: Add a nested comment explaining why this method is empty, throw a 'NotSupportedException' or complete the implementation. (https://rules.sonarsource.com/csharp/RSPEC-1186) [C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\ConsoleApp106.csproj]
+
+
+"C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106.sln" (rebuild target) (1) ->
+"C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\ConsoleApp106Test.csproj" (Rebuild target) (3) ->
+  C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\UnitTest1.cs(12,17): warning CS0168: The variable 'p' is declared but never used [C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\ConsoleApp106Test.csproj]
+  C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\UnitTest1.cs(13,17): warning CS0168: The variable 'c' is declared but never used [C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\ConsoleApp106Test.csproj]
+  C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\UnitTest1.cs(10,21): warning S2699: Add at least one assertion to this test case. (https://rules.sonarsource.com/csharp/RSPEC-2699) [C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\ConsoleApp106Test.csproj]
+
+    5 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:05.72
+
+C:\Users\michal\source\repos\ConsoleApp106>"C:\sonar-scanner-11.0.0.126294-net-framework\SonarScanner.MSBuild.exe" end 
+SonarScanner for .NET 11.0
+Using the .NET Framework version of the Scanner for .NET
+Post-processing started.
+11:27:16.577  Uninstalling target: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\bin\targets\SonarQube.Integration.targets
+11:27:16.581  sonar.verbose=true was specified - setting the log verbosity to 'Debug'
+11:27:16.582  Loading the SonarQube analysis config from C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\SonarQubeAnalysisConfig.xml
+11:27:16.582  Not running under TeamBuild
+11:27:16.582  Analysis base directory: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube
+Build directory: 
+Bin directory: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\bin
+Config directory: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf
+Output directory: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out
+Config file: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\conf\SonarQubeAnalysisConfig.xml
+11:27:16.586  Generating SonarQube project properties file to C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\sonar-project.properties
+11:27:16.602  Setting analysis property: sonar.visualstudio.enable=false
+11:27:16.64  The supplied Code Analysis ErrorLog file is a valid json file and does not need to be fixed: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\0\Issues.json
+11:27:16.641  The supplied Code Analysis ErrorLog file is a valid json file and does not need to be fixed: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\1\Issues.json
+11:27:16.654  Starting with Scanner for .NET v8 the way the `sonar.projectBaseDir` property is automatically detected has changed and this has an impact on the files that are analyzed and other properties that are resolved relative to it like `sonar.exclusions` and `sonar.test.exclusions`. If you would like to customize the behavior, please set the `sonar.projectBaseDir` property to point to a directory that contains all the source code you want to analyze. The path may be relative (to the directory from which the analysis was started) or absolute.
+11:27:16.655  Using working directory as project base directory: 'C:\Users\michal\source\repos\ConsoleApp106'.
+11:27:16.667  Reading directories from: 'C:\Users\michal\source\repos\ConsoleApp106'.
+11:27:16.727  Found 211 directories in: 'C:\Users\michal\source\repos\ConsoleApp106'.
+11:27:16.728  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\.vs'.
+11:27:16.729  Found 0 files in: 'C:\Users\michal\source\repos\ConsoleApp106\.vs'.
+11:27:16.729  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106'.
+11:27:16.73  Found 3 files in: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106'.
+11:27:16.732  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test'.
+11:27:16.733  Found 3 files in: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test'.
+11:27:16.733  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages'.
+11:27:16.734  Found 0 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages'.
+11:27:16.734  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\.vs\ConsoleApp106'.
+11:27:16.735  Found 0 files in: 'C:\Users\michal\source\repos\ConsoleApp106\.vs\ConsoleApp106'.
+11:27:16.735  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\.vs\ConsoleApp106\CopilotIndices'.
+11:27:16.735  Found 0 files in: 'C:\Users\michal\source\repos\ConsoleApp106\.vs\ConsoleApp106\CopilotIndices'.
+11:27:16.736  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\.vs\ConsoleApp106\FileContentIndex'.
+11:27:16.736  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\.vs\ConsoleApp106\FileContentIndex'.
+11:27:16.736  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\.vs\ConsoleApp106\v17'.
+11:27:16.737  Found 3 files in: 'C:\Users\michal\source\repos\ConsoleApp106\.vs\ConsoleApp106\v17'.
+11:27:16.737  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\.vs\ConsoleApp106\CopilotIndices\17.14.1561.44479'.
+11:27:16.738  Found 6 files in: 'C:\Users\michal\source\repos\ConsoleApp106\.vs\ConsoleApp106\CopilotIndices\17.14.1561.44479'.
+11:27:16.738  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\bin'.
+11:27:16.739  Found 0 files in: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\bin'.
+11:27:16.739  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\obj'.
+11:27:16.74  Found 0 files in: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\obj'.
+11:27:16.74  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\Properties'.
+11:27:16.74  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\Properties'.
+11:27:16.741  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\bin\Debug'.
+11:27:16.741  Found 3 files in: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\bin\Debug'.
+11:27:16.741  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\obj\Debug'.
+11:27:16.742  Found 7 files in: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\obj\Debug'.
+11:27:16.743  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\obj\Debug\TempPE'.
+11:27:16.744  Found 0 files in: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\obj\Debug\TempPE'.
+11:27:16.744  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin'.
+11:27:16.744  Found 0 files in: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin'.
+11:27:16.745  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\obj'.
+11:27:16.745  Found 0 files in: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\obj'.
+11:27:16.745  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\Properties'.
+11:27:16.746  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\Properties'.
+11:27:16.746  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug'.
+11:27:16.746  Found 10 files in: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\bin\Debug'.
+11:27:16.749  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\obj\Debug'.
+11:27:16.75  Found 8 files in: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\obj\Debug'.
+11:27:16.75  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\obj\Debug\TempPE'.
+11:27:16.751  Found 0 files in: 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\obj\Debug\TempPE'.
+11:27:16.751  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10'.
+11:27:16.751  Found 3 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10'.
+11:27:16.752  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10'.
+11:27:16.752  Found 3 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10'.
+11:27:16.752  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build'.
+11:27:16.753  Found 0 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build'.
+11:27:16.753  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45'.
+11:27:16.753  Found 3 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45'.
+11:27:16.754  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46'.
+11:27:16.754  Found 4 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46'.
+11:27:16.755  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0'.
+11:27:16.755  Found 4 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0'.
+11:27:16.756  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0'.
+11:27:16.756  Found 3 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0'.
+11:27:16.757  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5'.
+11:27:16.757  Found 3 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5'.
+11:27:16.758  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0'.
+11:27:16.758  Found 4 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0'.
+11:27:16.759  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common'.
+11:27:16.759  Found 5 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common'.
+11:27:16.76  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\cs'.
+11:27:16.761  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\cs'.
+11:27:16.761  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\de'.
+11:27:16.761  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\de'.
+11:27:16.762  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\es'.
+11:27:16.762  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\es'.
+11:27:16.763  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\fr'.
+11:27:16.763  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\fr'.
+11:27:16.765  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\it'.
+11:27:16.765  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\it'.
+11:27:16.766  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\ja'.
+11:27:16.767  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\ja'.
+11:27:16.767  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\ko'.
+11:27:16.768  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\ko'.
+11:27:16.768  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\pl'.
+11:27:16.768  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\pl'.
+11:27:16.769  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\pt-BR'.
+11:27:16.769  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\pt-BR'.
+11:27:16.769  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\ru'.
+11:27:16.77  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\ru'.
+11:27:16.77  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\tr'.
+11:27:16.771  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\tr'.
+11:27:16.771  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\zh-Hans'.
+11:27:16.772  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\zh-Hans'.
+11:27:16.772  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\zh-Hant'.
+11:27:16.772  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net45\zh-Hant'.
+11:27:16.773  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\cs'.
+11:27:16.773  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\cs'.
+11:27:16.774  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\de'.
+11:27:16.774  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\de'.
+11:27:16.775  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\es'.
+11:27:16.775  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\es'.
+11:27:16.775  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\fr'.
+11:27:16.776  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\fr'.
+11:27:16.776  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\it'.
+11:27:16.777  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\it'.
+11:27:16.777  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\ja'.
+11:27:16.778  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\ja'.
+11:27:16.778  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\ko'.
+11:27:16.778  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\ko'.
+11:27:16.779  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\pl'.
+11:27:16.779  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\pl'.
+11:27:16.78  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\pt-BR'.
+11:27:16.781  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\pt-BR'.
+11:27:16.782  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\ru'.
+11:27:16.782  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\ru'.
+11:27:16.783  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\tr'.
+11:27:16.784  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\tr'.
+11:27:16.784  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\zh-Hans'.
+11:27:16.785  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\zh-Hans'.
+11:27:16.785  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\zh-Hant'.
+11:27:16.785  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\zh-Hant'.
+11:27:16.786  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\cs'.
+11:27:16.787  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\cs'.
+11:27:16.787  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\de'.
+11:27:16.788  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\de'.
+11:27:16.788  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\es'.
+11:27:16.788  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\es'.
+11:27:16.789  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\fr'.
+11:27:16.789  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\fr'.
+11:27:16.79  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\it'.
+11:27:16.79  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\it'.
+11:27:16.791  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\ja'.
+11:27:16.791  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\ja'.
+11:27:16.792  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\ko'.
+11:27:16.792  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\ko'.
+11:27:16.793  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\pl'.
+11:27:16.793  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\pl'.
+11:27:16.793  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\pt-BR'.
+11:27:16.794  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\pt-BR'.
+11:27:16.794  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\ru'.
+11:27:16.795  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\ru'.
+11:27:16.795  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\tr'.
+11:27:16.796  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\tr'.
+11:27:16.796  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\winui'.
+11:27:16.797  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\winui'.
+11:27:16.797  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\zh-Hans'.
+11:27:16.798  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\zh-Hans'.
+11:27:16.798  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\zh-Hant'.
+11:27:16.798  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net5.0\zh-Hant'.
+11:27:16.799  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\cs'.
+11:27:16.799  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\cs'.
+11:27:16.8  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\de'.
+11:27:16.8  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\de'.
+11:27:16.801  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\es'.
+11:27:16.801  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\es'.
+11:27:16.801  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\fr'.
+11:27:16.802  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\fr'.
+11:27:16.802  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\it'.
+11:27:16.803  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\it'.
+11:27:16.804  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\ja'.
+11:27:16.804  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\ja'.
+11:27:16.804  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\ko'.
+11:27:16.805  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\ko'.
+11:27:16.805  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\pl'.
+11:27:16.806  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\pl'.
+11:27:16.807  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\pt-BR'.
+11:27:16.807  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\pt-BR'.
+11:27:16.807  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\ru'.
+11:27:16.808  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\ru'.
+11:27:16.808  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\tr'.
+11:27:16.809  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\tr'.
+11:27:16.809  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\zh-Hans'.
+11:27:16.81  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\zh-Hans'.
+11:27:16.81  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\zh-Hant'.
+11:27:16.811  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netcoreapp1.0\zh-Hant'.
+11:27:16.811  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\cs'.
+11:27:16.812  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\cs'.
+11:27:16.812  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\de'.
+11:27:16.813  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\de'.
+11:27:16.813  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\es'.
+11:27:16.814  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\es'.
+11:27:16.814  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\fr'.
+11:27:16.815  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\fr'.
+11:27:16.815  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\it'.
+11:27:16.816  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\it'.
+11:27:16.816  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\ja'.
+11:27:16.816  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\ja'.
+11:27:16.817  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\ko'.
+11:27:16.817  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\ko'.
+11:27:16.818  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\pl'.
+11:27:16.818  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\pl'.
+11:27:16.819  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\pt-BR'.
+11:27:16.819  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\pt-BR'.
+11:27:16.819  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\ru'.
+11:27:16.82  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\ru'.
+11:27:16.82  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\tr'.
+11:27:16.821  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\tr'.
+11:27:16.821  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\zh-Hans'.
+11:27:16.821  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\zh-Hans'.
+11:27:16.822  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\zh-Hant'.
+11:27:16.822  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\netstandard1.5\zh-Hant'.
+11:27:16.823  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\cs'.
+11:27:16.824  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\cs'.
+11:27:16.824  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\de'.
+11:27:16.824  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\de'.
+11:27:16.825  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\es'.
+11:27:16.825  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\es'.
+11:27:16.826  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\fr'.
+11:27:16.826  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\fr'.
+11:27:16.827  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\it'.
+11:27:16.827  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\it'.
+11:27:16.827  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\ja'.
+11:27:16.828  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\ja'.
+11:27:16.828  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\ko'.
+11:27:16.829  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\ko'.
+11:27:16.829  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\pl'.
+11:27:16.83  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\pl'.
+11:27:16.83  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\pt-BR'.
+11:27:16.83  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\pt-BR'.
+11:27:16.832  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\ru'.
+11:27:16.832  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\ru'.
+11:27:16.833  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\tr'.
+11:27:16.833  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\tr'.
+11:27:16.834  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\zh-Hans'.
+11:27:16.834  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\zh-Hans'.
+11:27:16.835  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\zh-Hant'.
+11:27:16.835  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\uap10.0\zh-Hant'.
+11:27:16.836  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\cs'.
+11:27:16.836  Found 6 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\cs'.
+11:27:16.837  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\de'.
+11:27:16.838  Found 6 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\de'.
+11:27:16.839  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\es'.
+11:27:16.839  Found 6 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\es'.
+11:27:16.84  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\fr'.
+11:27:16.841  Found 6 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\fr'.
+11:27:16.842  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\it'.
+11:27:16.843  Found 6 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\it'.
+11:27:16.844  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\ja'.
+11:27:16.844  Found 6 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\ja'.
+11:27:16.845  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\ko'.
+11:27:16.846  Found 6 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\ko'.
+11:27:16.846  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\pl'.
+11:27:16.847  Found 6 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\pl'.
+11:27:16.848  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\pt-BR'.
+11:27:16.848  Found 6 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\pt-BR'.
+11:27:16.849  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\ru'.
+11:27:16.85  Found 6 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\ru'.
+11:27:16.85  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\tr'.
+11:27:16.851  Found 6 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\tr'.
+11:27:16.852  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\zh-Hans'.
+11:27:16.852  Found 6 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\zh-Hans'.
+11:27:16.853  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\zh-Hant'.
+11:27:16.853  Found 6 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\zh-Hant'.
+11:27:16.854  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build'.
+11:27:16.855  Found 0 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build'.
+11:27:16.855  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib'.
+11:27:16.855  Found 0 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib'.
+11:27:16.856  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0'.
+11:27:16.857  Found 3 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0'.
+11:27:16.858  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\cs'.
+11:27:16.858  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\cs'.
+11:27:16.859  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\de'.
+11:27:16.859  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\de'.
+11:27:16.86  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\es'.
+11:27:16.86  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\es'.
+11:27:16.861  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\fr'.
+11:27:16.861  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\fr'.
+11:27:16.862  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\it'.
+11:27:16.862  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\it'.
+11:27:16.862  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\ja'.
+11:27:16.863  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\ja'.
+11:27:16.863  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\ko'.
+11:27:16.864  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\ko'.
+11:27:16.864  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\pl'.
+11:27:16.864  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\pl'.
+11:27:16.865  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\pt-BR'.
+11:27:16.865  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\pt-BR'.
+11:27:16.866  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\ru'.
+11:27:16.866  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\ru'.
+11:27:16.866  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\tr'.
+11:27:16.867  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\tr'.
+11:27:16.867  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\winui'.
+11:27:16.867  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\winui'.
+11:27:16.868  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\zh-Hans'.
+11:27:16.868  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\zh-Hans'.
+11:27:16.869  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\zh-Hant'.
+11:27:16.869  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\build\net5.0\zh-Hant'.
+11:27:16.869  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45'.
+11:27:16.87  Found 4 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45'.
+11:27:16.87  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0'.
+11:27:16.871  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0'.
+11:27:16.871  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0'.
+11:27:16.872  Found 4 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0'.
+11:27:16.873  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0'.
+11:27:16.874  Found 4 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0'.
+11:27:16.874  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\cs'.
+11:27:16.875  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\cs'.
+11:27:16.875  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\de'.
+11:27:16.876  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\de'.
+11:27:16.877  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\es'.
+11:27:16.877  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\es'.
+11:27:16.878  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\fr'.
+11:27:16.878  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\fr'.
+11:27:16.879  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\it'.
+11:27:16.879  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\it'.
+11:27:16.879  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\ja'.
+11:27:16.88  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\ja'.
+11:27:16.88  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\ko'.
+11:27:16.881  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\ko'.
+11:27:16.881  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\pl'.
+11:27:16.882  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\pl'.
+11:27:16.882  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\pt-BR'.
+11:27:16.883  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\pt-BR'.
+11:27:16.883  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\ru'.
+11:27:16.884  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\ru'.
+11:27:16.884  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\tr'.
+11:27:16.885  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\tr'.
+11:27:16.886  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\zh-Hans'.
+11:27:16.886  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\zh-Hans'.
+11:27:16.887  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\zh-Hant'.
+11:27:16.888  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net45\zh-Hant'.
+11:27:16.888  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\cs'.
+11:27:16.889  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\cs'.
+11:27:16.889  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\de'.
+11:27:16.89  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\de'.
+11:27:16.891  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\es'.
+11:27:16.891  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\es'.
+11:27:16.892  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\fr'.
+11:27:16.892  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\fr'.
+11:27:16.893  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\it'.
+11:27:16.893  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\it'.
+11:27:16.894  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\ja'.
+11:27:16.894  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\ja'.
+11:27:16.894  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\ko'.
+11:27:16.895  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\ko'.
+11:27:16.895  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\pl'.
+11:27:16.896  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\pl'.
+11:27:16.896  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\pt-BR'.
+11:27:16.897  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\pt-BR'.
+11:27:16.897  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\ru'.
+11:27:16.897  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\ru'.
+11:27:16.898  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\tr'.
+11:27:16.898  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\tr'.
+11:27:16.899  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\zh-Hans'.
+11:27:16.899  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\zh-Hans'.
+11:27:16.899  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\zh-Hant'.
+11:27:16.9  Found 1 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\net5.0\zh-Hant'.
+11:27:16.9  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\cs'.
+11:27:16.901  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\cs'.
+11:27:16.901  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\de'.
+11:27:16.902  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\de'.
+11:27:16.902  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\es'.
+11:27:16.903  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\es'.
+11:27:16.903  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\fr'.
+11:27:16.904  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\fr'.
+11:27:16.904  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\it'.
+11:27:16.905  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\it'.
+11:27:16.906  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\ja'.
+11:27:16.907  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\ja'.
+11:27:16.907  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\ko'.
+11:27:16.908  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\ko'.
+11:27:16.908  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\pl'.
+11:27:16.909  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\pl'.
+11:27:16.91  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\pt-BR'.
+11:27:16.91  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\pt-BR'.
+11:27:16.91  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\ru'.
+11:27:16.911  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\ru'.
+11:27:16.911  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\tr'.
+11:27:16.912  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\tr'.
+11:27:16.912  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\zh-Hans'.
+11:27:16.913  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\zh-Hans'.
+11:27:16.913  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\zh-Hant'.
+11:27:16.914  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\netstandard1.0\zh-Hant'.
+11:27:16.914  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\cs'.
+11:27:16.915  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\cs'.
+11:27:16.915  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\de'.
+11:27:16.916  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\de'.
+11:27:16.916  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\es'.
+11:27:16.917  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\es'.
+11:27:16.917  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\fr'.
+11:27:16.918  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\fr'.
+11:27:16.919  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\it'.
+11:27:16.919  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\it'.
+11:27:16.92  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\ja'.
+11:27:16.921  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\ja'.
+11:27:16.921  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\ko'.
+11:27:16.921  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\ko'.
+11:27:16.922  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\pl'.
+11:27:16.922  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\pl'.
+11:27:16.923  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\pt-BR'.
+11:27:16.924  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\pt-BR'.
+11:27:16.924  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\ru'.
+11:27:16.924  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\ru'.
+11:27:16.925  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\tr'.
+11:27:16.925  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\tr'.
+11:27:16.926  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\zh-Hans'.
+11:27:16.927  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\zh-Hans'.
+11:27:16.928  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\zh-Hant'.
+11:27:16.928  Found 2 files in: 'C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestFramework.2.2.10\lib\uap10.0\zh-Hant'.
+11:27:16.929  Reading files from: 'C:\Users\michal\source\repos\ConsoleApp106'.
+11:27:16.93  Found 3 files in: 'C:\Users\michal\source\repos\ConsoleApp106'.
+11:27:16.946  Dumping content of sonar-project.properties
+------------------------------------------------------------------------
+sonar.projectKey=ConsoleApp106
+sonar.working.directory=C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\.sonar
+sonar.projectBaseDir=C:\\Users\\michal\\source\\repos\\ConsoleApp106
+sonar.pullrequest.cache.basepath=C:\\Users\\michal\\source\\repos\\ConsoleApp106
+sonar.sources=\
+"C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.vs\\ConsoleApp106\\v17\\DocumentLayout.backup.json",\
+"C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.vs\\ConsoleApp106\\v17\\DocumentLayout.json"
+
+7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.projectKey=ConsoleApp106:7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9
+7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.projectName=ConsoleApp106
+7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.projectBaseDir=C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106
+7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.sourceEncoding=utf-8
+7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.tests=
+7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.sources=\
+"C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106\\Program.cs",\
+"C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106\\Properties\\AssemblyInfo.cs",\
+"C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106\\App.config",\
+"C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106\\bin\\Debug\\ConsoleApp106.exe.config"
+
+7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.cs.analyzer.projectOutPaths=\
+"C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\0"
+7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.cs.roslyn.reportFilePaths=\
+"C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\0\\Issues.json"
+7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.cs.scanner.telemetry=\
+"C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\0\\Telemetry.json"
+
+7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.working.directory=C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\.sonar\\mod0
+24500D44-6525-4FB9-A428-BCEDD6446998.sonar.projectKey=ConsoleApp106:24500D44-6525-4FB9-A428-BCEDD6446998
+24500D44-6525-4FB9-A428-BCEDD6446998.sonar.projectName=ConsoleApp106Test
+24500D44-6525-4FB9-A428-BCEDD6446998.sonar.projectBaseDir=C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106Test
+24500D44-6525-4FB9-A428-BCEDD6446998.sonar.sourceEncoding=utf-8
+24500D44-6525-4FB9-A428-BCEDD6446998.sonar.sources=
+24500D44-6525-4FB9-A428-BCEDD6446998.sonar.tests=\
+"C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106Test\\packages.config",\
+"C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106Test\\UnitTest1.cs",\
+"C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106Test\\Properties\\AssemblyInfo.cs"
+
+24500D44-6525-4FB9-A428-BCEDD6446998.sonar.cs.analyzer.projectOutPaths=\
+"C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\1"
+24500D44-6525-4FB9-A428-BCEDD6446998.sonar.cs.roslyn.reportFilePaths=\
+"C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\1\\Issues.json"
+24500D44-6525-4FB9-A428-BCEDD6446998.sonar.cs.scanner.telemetry=\
+"C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\1\\Telemetry.json"
+
+24500D44-6525-4FB9-A428-BCEDD6446998.sonar.working.directory=C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\.sonar\\mod1
+sonar.host.url=http://l:20261
+sonar.cs.vscoveragexml.reportsPaths=coverage.xml
+sonar.test.exclusions=**/*.*
+sonar.exclusions=coverage.xml
+sonar.visualstudio.enable=false
+
+sonar.modules=7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9,24500D44-6525-4FB9-A428-BCEDD6446998
+
+
+------------------------------------------------------------------------
+11:27:16.95  Writing processing summary to C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\ProjectInfo.log
+11:27:17.018  Writing Scanner Engine Input to C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\ScannerEngineInput.json
+11:27:17.018  {
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.0"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1771324036000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "ConsoleApp106"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "C:\\Users\\michal\\source\\repos\\ConsoleApp106"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "C:\\Users\\michal\\source\\repos\\ConsoleApp106"
+    },
+    {
+      "key": "sonar.sources",
+      "value": "C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.vs\\ConsoleApp106\\v17\\DocumentLayout.backup.json,C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.vs\\ConsoleApp106\\v17\\DocumentLayout.json"
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9,24500D44-6525-4FB9-A428-BCEDD6446998"
+    },
+    {
+      "key": "7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.projectKey",
+      "value": "ConsoleApp106:7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9"
+    },
+    {
+      "key": "7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.projectName",
+      "value": "ConsoleApp106"
+    },
+    {
+      "key": "7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.projectBaseDir",
+      "value": "C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106"
+    },
+    {
+      "key": "7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.working.directory",
+      "value": "C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\.sonar\\mod0"
+    },
+    {
+      "key": "7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.sources",
+      "value": "C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106\\Program.cs,C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106\\Properties\\AssemblyInfo.cs,C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106\\App.config,C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106\\bin\\Debug\\ConsoleApp106.exe.config"
+    },
+    {
+      "key": "7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\0"
+    },
+    {
+      "key": "7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\0\\Issues.json"
+    },
+    {
+      "key": "7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\0\\Telemetry.json"
+    },
+    {
+      "key": "24500D44-6525-4FB9-A428-BCEDD6446998.sonar.projectKey",
+      "value": "ConsoleApp106:24500D44-6525-4FB9-A428-BCEDD6446998"
+    },
+    {
+      "key": "24500D44-6525-4FB9-A428-BCEDD6446998.sonar.projectName",
+      "value": "ConsoleApp106Test"
+    },
+    {
+      "key": "24500D44-6525-4FB9-A428-BCEDD6446998.sonar.projectBaseDir",
+      "value": "C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106Test"
+    },
+    {
+      "key": "24500D44-6525-4FB9-A428-BCEDD6446998.sonar.working.directory",
+      "value": "C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\.sonar\\mod1"
+    },
+    {
+      "key": "24500D44-6525-4FB9-A428-BCEDD6446998.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "24500D44-6525-4FB9-A428-BCEDD6446998.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "24500D44-6525-4FB9-A428-BCEDD6446998.sonar.tests",
+      "value": "C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106Test\\packages.config,C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106Test\\UnitTest1.cs,C:\\Users\\michal\\source\\repos\\ConsoleApp106\\ConsoleApp106Test\\Properties\\AssemblyInfo.cs"
+    },
+    {
+      "key": "24500D44-6525-4FB9-A428-BCEDD6446998.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\1"
+    },
+    {
+      "key": "24500D44-6525-4FB9-A428-BCEDD6446998.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\1\\Issues.json"
+    },
+    {
+      "key": "24500D44-6525-4FB9-A428-BCEDD6446998.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\michal\\source\\repos\\ConsoleApp106\\.sonarqube\\out\\1\\Telemetry.json"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://l:20261"
+    },
+    {
+      "key": "sonar.cs.vscoveragexml.reportsPaths",
+      "value": "coverage.xml"
+    },
+    {
+      "key": "sonar.verbose",
+      "value": "true"
+    },
+    {
+      "key": "sonar.test.exclusions",
+      "value": "**/*.*"
+    },
+    {
+      "key": "sonar.exclusions",
+      "value": "coverage.xml"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}
+11:27:17.034  Using Java found in Analysis Config: C:\Users\michal\.sonar\cache\39c5e23f3ce4d420663afba8ffde28034b72e2b3e240943dc2321bc1f912eef9\OpenJDK21U-jre_x64_windows_hotspot_21.0.9_10.zip_extracted\jdk-21.0.9+10-jre/bin/java.exe
+11:27:17.039  Using the supplied value for SONAR_SCANNER_OPTS. Value: -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005
+11:27:17.04  Using the supplied value for SONAR_SCANNER_OPTS. Value: -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005
+11:27:17.08  Executing file C:\Users\michal\.sonar\cache\39c5e23f3ce4d420663afba8ffde28034b72e2b3e240943dc2321bc1f912eef9\OpenJDK21U-jre_x64_windows_hotspot_21.0.9_10.zip_extracted\jdk-21.0.9+10-jre/bin/java.exe
+  Args: -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005 -jar C:\Users\michal\.sonar\cache\c0b77b6b16d2ffb733c3cabbfdbc78c27a98f10497594a4aa4e35d62ed7ce39c\scanner-datacenter-2026.1.0.118544-all.jar <sensitive data removed>
+  Working directory: C:\Users\michal\source\repos\ConsoleApp106
+  Timeout (ms):-1
+  Process id: 25400
+11:27:17.261  Listening for transport dt_socket at address: 5005
+11:27:17.505  INFO: Starting SonarScanner Engine...
+11:27:17.507  INFO: Java 21.0.9 Eclipse Adoptium (64-bit)
+11:27:17.529  DEBUG: JVM max available memory: 15 GB
+11:27:17.704  DEBUG: Data Center 2026.1.0.118544
+11:27:17.843  DEBUG: Sonar User Home: C:\Users\michal\.sonar
+11:27:17.933  DEBUG: Loading OS trusted SSL certificates...
+11:27:17.933  DEBUG: This operation might be slow or even get stuck. You can skip it by passing the scanner property 'sonar.scanner.skipSystemTruststore=true'
+11:27:18.091  DEBUG: Successfully loaded KeyStore of the type [Windows-ROOT] having [64] entries
+11:27:18.151  DEBUG: Successfully loaded KeyStore of the type [Windows-ROOT-LOCALMACHINE] having [64] entries
+11:27:18.214  DEBUG: Successfully loaded KeyStore of the type [Windows-ROOT-CURRENTUSER] having [64] entries
+11:27:18.339  DEBUG: Successfully loaded KeyStore of the type [Windows-MY] having [2] entries
+11:27:18.433  DEBUG: Successfully loaded KeyStore of the type [Windows-MY-CURRENTUSER] having [2] entries
+11:27:18.495  DEBUG: Successfully loaded KeyStore of the type [Windows-MY-LOCALMACHINE] having [1] entries
+11:27:18.5  DEBUG: Loaded [197] system trusted certificates
+11:27:18.682  INFO: Load global settings
+11:27:18.69  DEBUG: --> GET http://l:20261/api/settings/values.protobuf
+11:27:18.771  DEBUG: <-- 200 http://l:20261/api/settings/values.protobuf (80ms, unknown-length body)
+11:27:18.81  INFO: Load global settings (done) | time=128ms
+11:27:18.813  INFO: Server id: 2E9AEE92-AZlDSO3hZDmJ-_YyXV75
+11:27:18.82  DEBUG: User cache: C:\Users\michal\.sonar\cache
+11:27:18.824  INFO: Loading required plugins
+11:27:18.824  INFO: Load plugins index
+11:27:18.825  DEBUG: --> GET http://l:20261/api/plugins/installed
+11:27:18.836  DEBUG: <-- 200 http://l:20261/api/plugins/installed (12ms, unknown-length body)
+11:27:18.846  INFO: Load plugins index (done) | time=22ms
+11:27:18.847  INFO: Load/download plugins
+11:27:18.942  INFO: Load/download plugins (done) | time=96ms
+11:27:18.943  DEBUG: Plugins not loaded because they are optional: [abap, sonarapex, architecture, architecturejavascriptfrontend, architecturejavafrontend, csharpenterprise, cpp, cfamilydependencies, cobol, checkstyle, dart, dbd, dbdjavafrontend, dbdpythonfrontend, dre, flex, go, web, jcl, jacoco, javasymbolicexecution, java, javascript, kotlin, php, pli, plsql, pmd, python, rpg, ruby, rust, sonarscala, jasmin, swift, tsql, vbnetenterprise, vb, security, securitycsharpfrontend, securitygofrontend, securityjavafrontend, securitykotlinfrontend, securityphpfrontend, securitypythonfrontend, securityvbnetfrontend, xml]
+11:27:18.994  DEBUG: Plugins loaded:
+11:27:18.995  DEBUG:   * Text Code Quality and Security 2.38.0.10279 (textenterprise)
+11:27:18.996  DEBUG:   * SoftVis3D Sonar plugin 1.1.0 (softvis3d)
+11:27:18.997  DEBUG:   * IaC Code Quality and Security 2.5.0.18803 (iac)
+11:27:18.998  DEBUG:   * Build Breaker 2.3.1.347 (buildbreaker)
+11:27:18.998  DEBUG:   * Clean as You Code 2.6.0.3665 (cayc)
+11:27:19.038  INFO: Loaded core extensions: developer-scanner, server-common
+11:27:19.051  DEBUG: Installed core extension: developer-scanner
+11:27:19.052  DEBUG: Installed core extension: server-common
+11:27:19.161  DEBUG: register org.eclipse.jgit.util.FS$FileStoreAttributes$$Lambda/0x00000282132cdcd8@21422231 with shutdown hook
+11:27:19.359  INFO: Process project properties
+11:27:19.385  INFO: Process project properties (done) | time=27ms
+11:27:19.404  INFO: Project key: ConsoleApp106
+11:27:19.405  INFO: Base dir: C:\Users\michal\source\repos\ConsoleApp106
+11:27:19.405  INFO: Working dir: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\.sonar
+11:27:19.406  DEBUG: Project global encoding: UTF-8, default locale: en_US
+11:27:19.417  INFO: Load project settings for component key: 'ConsoleApp106'
+11:27:19.418  DEBUG: --> GET http://l:20261/api/settings/values.protobuf?component=ConsoleApp106
+11:27:19.436  DEBUG: <-- 200 http://l:20261/api/settings/values.protobuf?component=ConsoleApp106 (19ms, unknown-length body)
+11:27:19.438  INFO: Load project settings for component key: 'ConsoleApp106' (done) | time=21ms
+11:27:19.471  INFO: Load project branches
+11:27:19.472  DEBUG: --> GET http://l:20261/api/project_branches/list?project=ConsoleApp106
+11:27:19.486  DEBUG: <-- 200 http://l:20261/api/project_branches/list?project=ConsoleApp106 (13ms, unknown-length body)
+11:27:19.493  INFO: Load project branches (done) | time=22ms
+11:27:19.495  INFO: Load branch configuration
+11:27:19.498  INFO: Load branch configuration (done) | time=3ms
+11:27:19.501  DEBUG: Creating module hierarchy
+11:27:19.501  DEBUG:   Init module 'ConsoleApp106'
+11:27:19.503  DEBUG:     Base dir: C:\Users\michal\source\repos\ConsoleApp106
+11:27:19.503  DEBUG:     Working dir: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\.sonar
+11:27:19.504  DEBUG:     Module global encoding: UTF-8, default locale: en_US
+11:27:19.504  DEBUG:   Init module 'ConsoleApp106'
+11:27:19.506  DEBUG:     Base dir: C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106
+11:27:19.507  DEBUG:     Working dir: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\.sonar\mod0
+11:27:19.507  DEBUG:     Module global encoding: UTF-8, default locale: en_US
+11:27:19.507  DEBUG:   Init module 'ConsoleApp106Test'
+11:27:19.509  DEBUG:     Base dir: C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test
+11:27:19.509  DEBUG:     Working dir: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\.sonar\mod1
+11:27:19.509  DEBUG:     Module global encoding: UTF-8, default locale: en_US
+11:27:19.526  INFO: Load quality profiles
+11:27:19.526  DEBUG: --> GET http://l:20261/api/qualityprofiles/search.protobuf?project=ConsoleApp106
+11:27:19.57  DEBUG: <-- 200 http://l:20261/api/qualityprofiles/search.protobuf?project=ConsoleApp106 (43ms, 6082-byte body)
+11:27:19.596  INFO: Load quality profiles (done) | time=70ms
+11:27:19.632  WARNING: WARN: SCM provider autodetection failed. Please use "sonar.scm.provider" to define SCM of your project, or disable the SCM Sensor in the project settings.
+11:27:19.65  INFO: Load active rules
+11:27:19.652  DEBUG: --> GET http://l:20261/api/v2/analysis/active_rules?projectKey=ConsoleApp106
+11:27:19.927  DEBUG: <-- 200 http://l:20261/api/v2/analysis/active_rules?projectKey=ConsoleApp106 (276ms, unknown-length body)
+11:27:20.123  INFO: Load active rules (done) | time=473ms
+11:27:20.131  INFO: Load analysis cache
+11:27:20.131  DEBUG: --> GET http://l:20261/api/analysis_cache/get?project=ConsoleApp106
+11:27:20.143  DEBUG: <-- 200 http://l:20261/api/analysis_cache/get?project=ConsoleApp106 (12ms, 143-byte body)
+11:27:20.194  INFO: Load analysis cache (143 bytes) | time=64ms
+11:27:20.224  DEBUG: --> GET http://l:20261/api/languages/list
+11:27:20.228  DEBUG: <-- 200 http://l:20261/api/languages/list (3ms, unknown-length body)
+11:27:20.237  DEBUG: --> GET http://l:20261/api/features/list
+11:27:20.314  DEBUG: <-- 200 http://l:20261/api/features/list (77ms, unknown-length body)
+11:27:20.323  DEBUG: Unable to get git remote origin URL
+Not inside a Git work tree: C:\Users\michal\source\repos\ConsoleApp106
+
+11:27:20.324  DEBUG: Git remote origin URL telemetry: UNDETECTED
+11:27:20.351  DEBUG: Declared patterns of language Kubernetes were converted to sonar.lang.patterns.kubernetes : 
+11:27:20.353  DEBUG: Declared patterns of language CSS were converted to sonar.lang.patterns.css : **/*.css,**/*.less,**/*.scss,**/*.sass
+11:27:20.353  DEBUG: Declared patterns of language Scala were converted to sonar.lang.patterns.scala : **/*.scala
+11:27:20.354  DEBUG: Declared patterns of language JSP were converted to sonar.lang.patterns.jsp : **/*.jsp,**/*.jspf,**/*.jspx
+11:27:20.354  DEBUG: Declared patterns of language JavaScript were converted to sonar.lang.patterns.js : **/*.js,**/*.jsx,**/*.cjs,**/*.mjs,**/*.vue
+11:27:20.355  DEBUG: Declared patterns of language Python were converted to sonar.lang.patterns.py : **/*.py
+11:27:20.355  DEBUG: Declared patterns of language Ansible were converted to sonar.lang.patterns.ansible : 
+11:27:20.356  DEBUG: Declared patterns of language Apex were converted to sonar.lang.patterns.apex : **/*.cls,**/*.trigger
+11:27:20.356  DEBUG: Declared patterns of language Docker were converted to sonar.lang.patterns.docker : **/*.dockerfile,**/Dockerfile,**/dockerfile
+11:27:20.357  DEBUG: Declared patterns of language PL/SQL were converted to sonar.lang.patterns.plsql : **/*.sql,**/*.pks,**/*.pkb
+11:27:20.357  DEBUG: Declared patterns of language Dart were converted to sonar.lang.patterns.dart : **/*.dart
+11:27:20.357  DEBUG: Declared patterns of language Rust were converted to sonar.lang.patterns.rust : **/*.rs
+11:27:20.358  DEBUG: Declared patterns of language JCL were converted to sonar.lang.patterns.jcl : **/*.jcl
+11:27:20.358  DEBUG: Declared patterns of language Java were converted to sonar.lang.patterns.java : **/*.java,**/*.jav
+11:27:20.359  DEBUG: Declared patterns of language HTML were converted to sonar.lang.patterns.web : **/*.html,**/*.xhtml,**/*.cshtml,**/*.vbhtml,**/*.aspx,**/*.ascx,**/*.rhtml,**/*.erb,**/*.shtm,**/*.shtml,**/*.cmp,**/*.twig
+11:27:20.359  DEBUG: Declared patterns of language Flex were converted to sonar.lang.patterns.flex : **/*.as
+11:27:20.36  DEBUG: Declared patterns of language XML were converted to sonar.lang.patterns.xml : **/*.xml,**/*.xsd,**/*.xsl,**/*.config,**/*.gso,**/*.gs
+11:27:20.36  DEBUG: Declared patterns of language JSON were converted to sonar.lang.patterns.json : **/*.json
+11:27:20.361  DEBUG: Declared patterns of language IPython Notebooks were converted to sonar.lang.patterns.ipynb : **/*.ipynb
+11:27:20.361  DEBUG: Declared patterns of language Text were converted to sonar.lang.patterns.text : 
+11:27:20.361  DEBUG: Declared patterns of language VB.NET were converted to sonar.lang.patterns.vbnet : **/*.vb
+11:27:20.362  DEBUG: Declared patterns of language CloudFormation were converted to sonar.lang.patterns.cloudformation : 
+11:27:20.362  DEBUG: Declared patterns of language Swift were converted to sonar.lang.patterns.swift : **/*.swift
+11:27:20.362  DEBUG: Declared patterns of language YAML were converted to sonar.lang.patterns.yaml : **/*.yaml,**/*.yml
+11:27:20.363  DEBUG: Declared patterns of language C++ were converted to sonar.lang.patterns.cpp : **/*.cc,**/*.cpp,**/*.cxx,**/*.c++,**/*.hh,**/*.hpp,**/*.hxx,**/*.h++,**/*.ipp,**/*.ixx,**/*.mxx,**/*.cppm,**/*.ccm,**/*.cxxm,**/*.c++m
+11:27:20.363  DEBUG: Declared patterns of language C were converted to sonar.lang.patterns.c : **/*.c,**/*.h
+11:27:20.364  DEBUG: Declared patterns of language Go were converted to sonar.lang.patterns.go : **/*.go
+11:27:20.364  DEBUG: Declared patterns of language Kotlin were converted to sonar.lang.patterns.kotlin : **/*.kt,**/*.kts
+11:27:20.364  DEBUG: Declared patterns of language RPG were converted to sonar.lang.patterns.rpg : **/*.rpg,**/*.rpgle,**/*.sqlrpgle,**/*.rpg,**/*.rpgle,**/*.sqlrpgle
+11:27:20.365  DEBUG: Declared patterns of language PL/I were converted to sonar.lang.patterns.pli : **/*.pli
+11:27:20.365  DEBUG: Declared patterns of language T-SQL were converted to sonar.lang.patterns.tsql : **/*.tsql
+11:27:20.365  DEBUG: Declared patterns of language Vb were converted to sonar.lang.patterns.vb : **/*.bas,**/*.frm,**/*.ctl
+11:27:20.366  DEBUG: Declared patterns of language Secrets were converted to sonar.lang.patterns.secrets : 
+11:27:20.366  DEBUG: Declared patterns of language Ruby were converted to sonar.lang.patterns.ruby : **/*.rb
+11:27:20.366  DEBUG: Declared patterns of language C# were converted to sonar.lang.patterns.cs : **/*.cs,**/*.razor
+11:27:20.367  DEBUG: Declared patterns of language COBOL were converted to sonar.lang.patterns.cobol : **/*.cbl
+11:27:20.367  DEBUG: Declared patterns of language Shell were converted to sonar.lang.patterns.shell : **/*.sh,**/*.bash
+11:27:20.368  DEBUG: Declared patterns of language PHP were converted to sonar.lang.patterns.php : **/*.php,**/*.php3,**/*.php4,**/*.php5,**/*.phtml,**/*.inc
+11:27:20.368  DEBUG: Declared patterns of language Terraform were converted to sonar.lang.patterns.terraform : **/*.tf
+11:27:20.368  DEBUG: Declared patterns of language Azure Resource Manager were converted to sonar.lang.patterns.azureresourcemanager : **/*.bicep
+11:27:20.369  DEBUG: Declared patterns of language ABAP were converted to sonar.lang.patterns.abap : **/*.abap,**/*.ab4,**/*.flow,**/*.asprog
+11:27:20.369  DEBUG: Declared patterns of language GitHub Actions were converted to sonar.lang.patterns.githubactions : 
+11:27:20.37  DEBUG: Declared patterns of language Objective-C were converted to sonar.lang.patterns.objc : **/*.m
+11:27:20.37  DEBUG: Declared patterns of language TypeScript were converted to sonar.lang.patterns.ts : **/*.ts,**/*.tsx,**/*.cts,**/*.mts
+11:27:20.38  INFO: Preprocessing files...
+11:27:20.413  INFO: 3 languages detected in 6 preprocessed files (done) | time=33ms
+11:27:20.414  INFO: 3 files ignored because of inclusion/exclusion patterns
+11:27:20.416  INFO: Loading plugins for detected languages
+11:27:20.416  DEBUG: Detected languages: [cs, xml, json]
+11:27:20.416  INFO: Load/download plugins
+11:27:20.491  INFO: Load/download plugins (done) | time=75ms
+11:27:20.492  DEBUG: Optional language-specific plugins not loaded: [abap, sonarapex, architecturejavascriptfrontend, architecturejavafrontend, cpp, cfamilydependencies, cobol, checkstyle, dart, dbd, dbdjavafrontend, dbdpythonfrontend, dre, flex, go, web, jcl, jacoco, javasymbolicexecution, java, javascript, kotlin, php, pli, plsql, pmd, python, rpg, ruby, rust, sonarscala, jasmin, swift, tsql, vbnetenterprise, vb, securitygofrontend, securityjavafrontend, securitykotlinfrontend, securityphpfrontend, securitypythonfrontend, securityvbnetfrontend]
+11:27:20.531  DEBUG: Plugins loaded:
+11:27:20.532  DEBUG:   * C# Code Quality and Security 10.18.0.131500 (csharpenterprise)
+11:27:20.532  DEBUG:   * Vulnerability Analysis 11.15.0.42969 (security)
+11:27:20.533  DEBUG:   * XML Code Quality and Security 2.15.0.7513 (xml)
+11:27:20.533  DEBUG:   * Architecture Analysis 2.14.0.8606 (architecture)
+11:27:20.533  DEBUG:   * Vulnerability Rules for C# 11.15.0.42969 (securitycsharpfrontend)
+11:27:20.658  INFO: Executing phase 2 project builders
+11:27:20.658  DEBUG: Execute project builder: org.sonarsource.dotnet.shared.plugins.GlobalProtobufFileProcessor
+11:27:20.659  DEBUG: Processing C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\0\output-cs\file-metadata.pb
+11:27:20.698  DEBUG: Processing C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\1\output-cs\file-metadata.pb
+11:27:20.699  INFO: Executing phase 2 project builders (done) | time=42ms
+11:27:20.705  INFO: Load project repositories
+11:27:20.706  DEBUG: --> GET http://l:20261/batch/project.protobuf?key=ConsoleApp106
+11:27:20.731  DEBUG: <-- 200 http://l:20261/batch/project.protobuf?key=ConsoleApp106 (25ms, 296-byte body)
+11:27:20.852  INFO: Load project repositories (done) | time=147ms
+11:27:20.861  DEBUG: Will ignore generated code
+11:27:20.868  DEBUG: Available languages:
+11:27:20.868  DEBUG:   * C# => "cs"
+11:27:20.868  DEBUG:   * XML => "xml"
+11:27:20.868  DEBUG:   * Secrets => "secrets"
+11:27:20.868  DEBUG:   * Text => "text"
+11:27:20.868  DEBUG:   * Terraform => "terraform"
+11:27:20.869  DEBUG:   * CloudFormation => "cloudformation"
+11:27:20.869  DEBUG:   * Kubernetes => "kubernetes"
+11:27:20.869  DEBUG:   * Docker => "docker"
+11:27:20.869  DEBUG:   * Azure Resource Manager => "azureresourcemanager"
+11:27:20.869  DEBUG:   * YAML => "yaml"
+11:27:20.869  DEBUG:   * JSON => "json"
+11:27:20.869  DEBUG:   * Ansible => "ansible"
+11:27:20.869  DEBUG:   * GitHub Actions => "githubactions"
+11:27:20.87  DEBUG:   * Shell => "shell"
+11:27:20.877  INFO: Indexing files...
+11:27:20.878  INFO: Project configuration:
+11:27:20.878  INFO:   Excluded sources: coverage.xml, **/obj/**
+11:27:20.878  INFO:   Excluded tests: **/*.*
+11:27:20.88  INFO: Indexing files of module 'ConsoleApp106Test'
+11:27:20.881  INFO:   Base dir: C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test
+11:27:20.882  DEBUG:   Test paths: packages.config, UnitTest1.cs, Properties/AssemblyInfo.cs
+11:27:20.883  INFO:   Excluded sources: coverage.xml, **/obj/**
+11:27:20.883  INFO:   Excluded tests: **/*.*
+11:27:20.883  INFO: Indexing files of module 'ConsoleApp106'
+11:27:20.884  INFO:   Base dir: C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106
+11:27:20.884  DEBUG:   Source paths: Program.cs, Properties/AssemblyInfo.cs, App.config, bin/Debug/ConsoleApp106.exe.config
+11:27:20.884  INFO:   Excluded sources: coverage.xml, **/obj/**
+11:27:20.885  INFO:   Excluded tests: **/*.*
+11:27:20.9  DEBUG: 'ConsoleApp106/Program.cs' generated metadata with charset 'UTF-8'
+11:27:20.902  DEBUG: 'ConsoleApp106/Program.cs' indexed with language 'cs'
+11:27:20.906  DEBUG: 'ConsoleApp106/Properties/AssemblyInfo.cs' generated metadata with charset 'UTF-8'
+11:27:20.907  DEBUG: 'ConsoleApp106/Properties/AssemblyInfo.cs' indexed with language 'cs'
+11:27:20.908  DEBUG: 'ConsoleApp106/App.config' indexed with language 'xml'
+11:27:20.908  DEBUG: 'ConsoleApp106/bin/Debug/ConsoleApp106.exe.config' indexed with language 'xml'
+11:27:20.908  INFO: Indexing files of module 'ConsoleApp106'
+11:27:20.908  INFO:   Base dir: C:\Users\michal\source\repos\ConsoleApp106
+11:27:20.909  DEBUG:   Source paths: .vs/ConsoleApp106/v17/DocumentLayout.backup.json, .vs/ConsoleApp106/v17/DocumentLayout.json
+11:27:20.909  INFO:   Excluded sources: coverage.xml, **/obj/**
+11:27:20.909  INFO:   Excluded tests: **/*.*
+11:27:20.909  DEBUG: '.vs/ConsoleApp106/v17/DocumentLayout.backup.json' indexed with language 'json'
+11:27:20.91  DEBUG: '.vs/ConsoleApp106/v17/DocumentLayout.json' indexed with language 'json'
+11:27:20.915  INFO: 6 files indexed (done) | time=33ms
+11:27:20.916  INFO: Quality profile for cs: Sonar way
+11:27:20.917  INFO: Quality profile for json: Sonar way
+11:27:20.917  INFO: Quality profile for xml: Sonar way
+11:27:20.917  INFO: ------------- Run sensors on module ConsoleApp106Test
+11:27:20.991  INFO: Load metrics repository
+11:27:20.992  DEBUG: --> GET http://l:20261/api/metrics/search?ps=500&p=1
+11:27:21.003  DEBUG: <-- 200 http://l:20261/api/metrics/search?ps=500&p=1 (10ms, unknown-length body)
+11:27:21.013  INFO: Load metrics repository (done) | time=22ms
+11:27:21.691  DEBUG: 'Import external issues report' skipped because of missing configuration requirements.
+Accessed configuration:
+- sonar.externalIssuesReportPaths: <empty>
+11:27:21.695  DEBUG: 'C# Telemetry' skipped because there is no related file in current project
+11:27:21.696  DEBUG: 'C# Telemetry Json' skipped because there is no related file in current project
+11:27:21.696  DEBUG: 'XML Sensor' skipped because there is no related file in current project
+11:27:21.697  DEBUG: 'IaC Terraform Sensor' skipped because there is no related file in current project
+11:27:21.697  DEBUG: 'IaC TFLint report Sensor' skipped because there is no related file in current project
+11:27:21.698  DEBUG: 'IaC CloudFormation Sensor' skipped because there is no related file in current project
+11:27:21.698  DEBUG: 'IaC cfn-lint report Sensor' skipped because there is no related file in current project
+11:27:21.699  DEBUG: 'IaC Kubernetes Sensor' skipped because there is no related file in current project
+11:27:21.699  DEBUG: 'IaC Azure Resource Manager Sensor' skipped because there is no related file in current project
+11:27:21.7  DEBUG: 'IaC Ansible Sensor' skipped because there is no related file in current project
+11:27:21.7  DEBUG: 'IaC ansible-lint report Sensor' skipped because there is no related file in current project
+11:27:21.7  DEBUG: 'IaC YAML Sensor' skipped because there is no related file in current project
+11:27:21.701  DEBUG: 'IaC JSON Sensor' skipped because there is no related file in current project
+11:27:21.701  DEBUG: 'Serverless configuration file sensor' skipped because there is no related file in current project
+11:27:21.702  DEBUG: 'AWS SAM template file sensor' skipped because there is no related file in current project
+11:27:21.702  DEBUG: Sensors : C# Project Type Information -> C# Analysis Log -> C# Method Declarations -> C# Properties -> IaC hadolint report Sensor -> Java Config Sensor -> IaC Docker Sensor -> IaC GitHub Actions Sensor -> IaC Shell Sensor
+11:27:21.703  INFO: Sensor C# Project Type Information [csharpenterprise]
+11:27:21.703  DEBUG: Adding file type information (has MAIN 'false', has TEST 'false') for project 'ConsoleApp106Test' (project key 'ConsoleApp106:ConsoleApp106:24500D44-6525-4FB9-A428-BCEDD6446998', base dir 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test'). For debug info, see ProjectInfo.xml in 'C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\1'.
+11:27:21.703  INFO: Sensor C# Project Type Information [csharpenterprise] (done) | time=1ms
+11:27:21.704  INFO: Sensor C# Analysis Log [csharpenterprise]
+11:27:21.704  DEBUG: Project 'ConsoleApp106:ConsoleApp106:24500D44-6525-4FB9-A428-BCEDD6446998': Analyzer working directory 'C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\1\output-cs' contains 8 .pb file(s)
+11:27:21.705  INFO: Roslyn version: 4.14.0.0
+11:27:21.705  INFO: Language version: CSharp7_3
+11:27:21.706  INFO: Concurrent execution: enabled
+11:27:21.707  DEBUG: File 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\obj\Debug\.NETFramework,Version=v4.7.2.AssemblyAttributes.cs' was recognized as generated
+11:27:21.707  INFO: Sensor C# Analysis Log [csharpenterprise] (done) | time=5ms
+11:27:21.707  INFO: Sensor C# Method Declarations [csharpenterprise]
+11:27:21.708  DEBUG: Start importing method declarations.
+11:27:21.708  DEBUG: Project 'ConsoleApp106:ConsoleApp106:24500D44-6525-4FB9-A428-BCEDD6446998': Analyzer working directory 'C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\1\output-cs' contains 8 .pb file(s)
+11:27:21.71  INFO: Sensor C# Method Declarations [csharpenterprise] (done) | time=5ms
+11:27:21.711  INFO: Sensor C# Properties [csharpenterprise]
+11:27:21.711  DEBUG: Project 'ConsoleApp106:ConsoleApp106:24500D44-6525-4FB9-A428-BCEDD6446998': Analyzer working directory 'C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\1\output-cs' contains 8 .pb file(s)
+11:27:21.712  DEBUG: Project 'ConsoleApp106:ConsoleApp106:24500D44-6525-4FB9-A428-BCEDD6446998': The Roslyn JSON report path has 'C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\1\Issues.json'
+11:27:21.712  INFO: Sensor C# Properties [csharpenterprise] (done) | time=2ms
+11:27:21.713  INFO: Sensor IaC hadolint report Sensor [iac]
+11:27:21.713  INFO: Sensor IaC hadolint report Sensor [iac] (done) | time=1ms
+11:27:21.714  INFO: Sensor Java Config Sensor [iac]
+11:27:21.718  INFO: There are no files to be analyzed for the Java language
+11:27:21.718  INFO: Sensor Java Config Sensor [iac] (done) | time=5ms
+11:27:21.719  INFO: Sensor IaC Docker Sensor [iac]
+11:27:21.719  DEBUG: Sensor IaC Docker Sensor is allowed to analyze hidden files
+11:27:21.72  INFO: There are no files to be analyzed for the Docker language
+11:27:21.72  INFO: Sensor IaC Docker Sensor [iac] (done) | time=1ms
+11:27:21.72  INFO: Sensor IaC GitHub Actions Sensor [iac]
+11:27:21.721  DEBUG: Sensor IaC GitHub Actions Sensor is allowed to analyze hidden files
+11:27:21.721  INFO: There are no files to be analyzed for the GitHub Actions language
+11:27:21.722  INFO: Sensor IaC GitHub Actions Sensor [iac] (done) | time=1ms
+11:27:21.722  INFO: Sensor IaC Shell Sensor [iac]
+11:27:21.722  DEBUG: Sensor IaC Shell Sensor is allowed to analyze hidden files
+11:27:21.723  INFO: There are no files to be analyzed for the Shell language
+11:27:21.723  INFO: Sensor IaC Shell Sensor [iac] (done) | time=0ms
+11:27:21.725  INFO: ------------- Run sensors on module ConsoleApp106
+11:27:21.772  DEBUG: 'Import external issues report' skipped because of missing configuration requirements.
+Accessed configuration:
+- sonar.externalIssuesReportPaths: <empty>
+11:27:21.772  DEBUG: 'IaC Terraform Sensor' skipped because there is no related file in current project
+11:27:21.773  DEBUG: 'IaC TFLint report Sensor' skipped because there is no related file in current project
+11:27:21.773  DEBUG: 'IaC CloudFormation Sensor' skipped because there is no related file in current project
+11:27:21.774  DEBUG: 'IaC cfn-lint report Sensor' skipped because there is no related file in current project
+11:27:21.774  DEBUG: 'IaC Kubernetes Sensor' skipped because there is no related file in current project
+11:27:21.774  DEBUG: 'IaC Azure Resource Manager Sensor' skipped because there is no related file in current project
+11:27:21.775  DEBUG: 'IaC Ansible Sensor' skipped because there is no related file in current project
+11:27:21.775  DEBUG: 'IaC ansible-lint report Sensor' skipped because there is no related file in current project
+11:27:21.775  DEBUG: 'IaC YAML Sensor' skipped because there is no related file in current project
+11:27:21.776  DEBUG: 'IaC JSON Sensor' skipped because there is no related file in current project
+11:27:21.776  DEBUG: 'Serverless configuration file sensor' skipped because there is no related file in current project
+11:27:21.776  DEBUG: 'AWS SAM template file sensor' skipped because there is no related file in current project
+11:27:21.777  DEBUG: Sensors : C# Project Type Information -> C# Analysis Log -> C# Method Declarations -> C# Telemetry -> C# Telemetry Json -> C# Properties -> XML Sensor -> IaC hadolint report Sensor -> Java Config Sensor -> IaC Docker Sensor -> IaC GitHub Actions Sensor -> IaC Shell Sensor
+11:27:21.777  INFO: Sensor C# Project Type Information [csharpenterprise]
+11:27:21.778  DEBUG: Adding file type information (has MAIN 'true', has TEST 'false') for project 'ConsoleApp106' (project key 'ConsoleApp106:ConsoleApp106:7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9', base dir 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106'). For debug info, see ProjectInfo.xml in 'C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\0'.
+11:27:21.778  INFO: Sensor C# Project Type Information [csharpenterprise] (done) | time=0ms
+11:27:21.779  INFO: Sensor C# Analysis Log [csharpenterprise]
+11:27:21.779  DEBUG: Project 'ConsoleApp106:ConsoleApp106:7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9': Analyzer working directory 'C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\0\output-cs' contains 8 .pb file(s)
+11:27:21.779  INFO: Roslyn version: 4.14.0.0
+11:27:21.78  INFO: Language version: CSharp7_3
+11:27:21.78  INFO: Concurrent execution: enabled
+11:27:21.78  DEBUG: File 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\obj\Debug\.NETFramework,Version=v4.7.2.AssemblyAttributes.cs' was recognized as generated
+11:27:21.78  INFO: Sensor C# Analysis Log [csharpenterprise] (done) | time=1ms
+11:27:21.781  INFO: Sensor C# Method Declarations [csharpenterprise]
+11:27:21.781  DEBUG: Start importing method declarations.
+11:27:21.781  DEBUG: Project 'ConsoleApp106:ConsoleApp106:7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9': Analyzer working directory 'C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\0\output-cs' contains 8 .pb file(s)
+11:27:21.782  INFO: Sensor C# Method Declarations [csharpenterprise] (done) | time=1ms
+11:27:21.782  INFO: Sensor C# Telemetry [csharpenterprise]
+11:27:21.782  DEBUG: Start importing metrics.
+11:27:21.783  DEBUG: Project 'ConsoleApp106:ConsoleApp106:7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9': Analyzer working directory 'C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\0\output-cs' contains 8 .pb file(s)
+11:27:21.783  INFO: Sensor C# Telemetry [csharpenterprise] (done) | time=4ms
+11:27:21.784  INFO: Sensor C# Telemetry Json [csharpenterprise]
+11:27:21.8  INFO: Sensor C# Telemetry Json [csharpenterprise] (done) | time=21ms
+11:27:21.801  INFO: Sensor C# Properties [csharpenterprise]
+11:27:21.801  DEBUG: Project 'ConsoleApp106:ConsoleApp106:7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9': Analyzer working directory 'C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\0\output-cs' contains 8 .pb file(s)
+11:27:21.801  DEBUG: Project 'ConsoleApp106:ConsoleApp106:7D4E90C7-ADD5-47C0-84CE-CAB17CD6FEE9': The Roslyn JSON report path has 'C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\0\Issues.json'
+11:27:21.802  INFO: Sensor C# Properties [csharpenterprise] (done) | time=1ms
+11:27:21.802  INFO: Sensor XML Sensor [xml]
+11:27:21.804  INFO: 2 source files to be analyzed
+11:27:21.805  DEBUG: 'ConsoleApp106/App.config' generated metadata with charset 'UTF-8'
+11:27:21.912  DEBUG: Count lines in file:///C:/Users/michal/source/repos/ConsoleApp106/ConsoleApp106/App.config
+11:27:21.959  DEBUG: 'ConsoleApp106/bin/Debug/ConsoleApp106.exe.config' generated metadata with charset 'UTF-8'
+11:27:21.961  DEBUG: Count lines in file:///C:/Users/michal/source/repos/ConsoleApp106/ConsoleApp106/bin/Debug/ConsoleApp106.exe.config
+11:27:21.976  INFO: 2/2 source files have been analyzed
+11:27:21.976  INFO: Sensor XML Sensor [xml] (done) | time=175ms
+11:27:21.977  INFO: Sensor IaC hadolint report Sensor [iac]
+11:27:21.977  INFO: Sensor IaC hadolint report Sensor [iac] (done) | time=0ms
+11:27:21.977  INFO: Sensor Java Config Sensor [iac]
+11:27:21.978  INFO: There are no files to be analyzed for the Java language
+11:27:21.978  INFO: Sensor Java Config Sensor [iac] (done) | time=1ms
+11:27:21.978  INFO: Sensor IaC Docker Sensor [iac]
+11:27:21.979  DEBUG: Sensor IaC Docker Sensor is allowed to analyze hidden files
+11:27:21.979  INFO: There are no files to be analyzed for the Docker language
+11:27:21.98  INFO: Sensor IaC Docker Sensor [iac] (done) | time=0ms
+11:27:21.98  INFO: Sensor IaC GitHub Actions Sensor [iac]
+11:27:21.98  DEBUG: Sensor IaC GitHub Actions Sensor is allowed to analyze hidden files
+11:27:21.98  INFO: There are no files to be analyzed for the GitHub Actions language
+11:27:21.981  INFO: Sensor IaC GitHub Actions Sensor [iac] (done) | time=1ms
+11:27:21.981  INFO: Sensor IaC Shell Sensor [iac]
+11:27:21.981  DEBUG: Sensor IaC Shell Sensor is allowed to analyze hidden files
+11:27:21.981  INFO: There are no files to be analyzed for the Shell language
+11:27:21.982  INFO: Sensor IaC Shell Sensor [iac] (done) | time=0ms
+11:27:21.982  INFO: ------------- Run sensors on module ConsoleApp106
+11:27:22.037  DEBUG: 'Import external issues report' skipped because of missing configuration requirements.
+Accessed configuration:
+- sonar.externalIssuesReportPaths: <empty>
+11:27:22.038  DEBUG: 'C# Telemetry' skipped because there is no related file in current project
+11:27:22.038  DEBUG: 'C# Telemetry Json' skipped because there is no related file in current project
+11:27:22.039  DEBUG: 'XML Sensor' skipped because there is no related file in current project
+11:27:22.039  DEBUG: 'IaC Terraform Sensor' skipped because there is no related file in current project
+11:27:22.039  DEBUG: 'IaC TFLint report Sensor' skipped because there is no related file in current project
+11:27:22.039  DEBUG: 'IaC Kubernetes Sensor' skipped because there is no related file in current project
+11:27:22.04  DEBUG: 'IaC Ansible Sensor' skipped because there is no related file in current project
+11:27:22.04  DEBUG: 'IaC ansible-lint report Sensor' skipped because there is no related file in current project
+11:27:22.04  DEBUG: 'IaC YAML Sensor' skipped because there is no related file in current project
+11:27:22.041  DEBUG: 'Serverless configuration file sensor' skipped because there is no related file in current project
+11:27:22.041  DEBUG: 'AWS SAM template file sensor' skipped because there is no related file in current project
+11:27:22.041  DEBUG: 'Generic Test Executions Report' skipped because of missing configuration requirements.
+Accessed configuration:
+- sonar.testExecutionReportPaths: <empty>
+- sonar.externalIssuesReportPaths: <empty>
+11:27:22.042  DEBUG: 'JavaSecuritySensor' skipped because there is no related file in current project
+11:27:22.042  DEBUG: 'VbNetSecuritySensor' skipped because there is no related file in current project
+11:27:22.042  DEBUG: 'PhpSecuritySensor' skipped because there is no related file in current project
+11:27:22.042  DEBUG: 'PythonSecuritySensor' skipped because there is no related file in current project
+11:27:22.042  DEBUG: 'KotlinSecuritySensor' skipped because there is no related file in current project
+11:27:22.043  DEBUG: 'GoSecuritySensor' skipped because there is no related file in current project
+11:27:22.043  DEBUG: Sensors : C# Project Type Information -> C# Analysis Log -> C# Method Declarations -> C# Properties -> IaC CloudFormation Sensor -> IaC cfn-lint report Sensor -> IaC hadolint report Sensor -> IaC Azure Resource Manager Sensor -> Java Config Sensor -> IaC Docker Sensor -> IaC GitHub Actions Sensor -> IaC Shell Sensor -> IaC JSON Sensor -> EnterpriseTextAndSecretsSensor -> CSharpSecuritySensor
+11:27:22.043  INFO: Sensor C# Project Type Information [csharpenterprise]
+11:27:22.044  INFO: Sensor C# Project Type Information [csharpenterprise] (done) | time=0ms
+11:27:22.046  INFO: Sensor C# Analysis Log [csharpenterprise]
+11:27:22.046  INFO: Sensor C# Analysis Log [csharpenterprise] (done) | time=0ms
+11:27:22.047  INFO: Sensor C# Method Declarations [csharpenterprise]
+11:27:22.047  DEBUG: Start importing method declarations.
+11:27:22.047  INFO: Sensor C# Method Declarations [csharpenterprise] (done) | time=0ms
+11:27:22.047  INFO: Sensor C# Properties [csharpenterprise]
+11:27:22.047  DEBUG: Project 'ConsoleApp106': No Roslyn issues reports have been found.
+11:27:22.048  INFO: Sensor C# Properties [csharpenterprise] (done) | time=0ms
+11:27:22.048  INFO: Sensor IaC CloudFormation Sensor [iac]
+11:27:22.048  DEBUG: '.vs/ConsoleApp106/v17/DocumentLayout.json' generated metadata with charset 'UTF-8'
+11:27:22.048  DEBUG: '.vs/ConsoleApp106/v17/DocumentLayout.backup.json' generated metadata with charset 'UTF-8'
+11:27:22.049  INFO: There are no files to be analyzed for the CloudFormation language
+11:27:22.049  INFO: Sensor IaC CloudFormation Sensor [iac] (done) | time=8ms
+11:27:22.049  INFO: Sensor IaC cfn-lint report Sensor [iac]
+11:27:22.05  INFO: Sensor IaC cfn-lint report Sensor [iac] (done) | time=1ms
+11:27:22.05  INFO: Sensor IaC hadolint report Sensor [iac]
+11:27:22.051  INFO: Sensor IaC hadolint report Sensor [iac] (done) | time=0ms
+11:27:22.051  INFO: Sensor IaC Azure Resource Manager Sensor [iac]
+11:27:22.051  INFO: There are no files to be analyzed for the Azure Resource Manager language
+11:27:22.052  INFO: Sensor IaC Azure Resource Manager Sensor [iac] (done) | time=3ms
+11:27:22.052  INFO: Sensor Java Config Sensor [iac]
+11:27:22.052  INFO: There are no files to be analyzed for the Java language
+11:27:22.053  INFO: Sensor Java Config Sensor [iac] (done) | time=0ms
+11:27:22.053  INFO: Sensor IaC Docker Sensor [iac]
+11:27:22.053  DEBUG: Sensor IaC Docker Sensor is allowed to analyze hidden files
+11:27:22.054  INFO: There are no files to be analyzed for the Docker language
+11:27:22.054  INFO: Sensor IaC Docker Sensor [iac] (done) | time=1ms
+11:27:22.054  INFO: Sensor IaC GitHub Actions Sensor [iac]
+11:27:22.055  DEBUG: Sensor IaC GitHub Actions Sensor is allowed to analyze hidden files
+11:27:22.055  INFO: There are no files to be analyzed for the GitHub Actions language
+11:27:22.055  INFO: Sensor IaC GitHub Actions Sensor [iac] (done) | time=0ms
+11:27:22.056  INFO: Sensor IaC Shell Sensor [iac]
+11:27:22.056  DEBUG: Sensor IaC Shell Sensor is allowed to analyze hidden files
+11:27:22.056  INFO: There are no files to be analyzed for the Shell language
+11:27:22.057  INFO: Sensor IaC Shell Sensor [iac] (done) | time=0ms
+11:27:22.057  INFO: Sensor IaC JSON Sensor [iac]
+11:27:22.057  DEBUG: Sensor for language "JSON" is disabled
+11:27:22.058  INFO: Sensor IaC JSON Sensor [iac] (done) | time=2ms
+11:27:22.058  INFO: Sensor EnterpriseTextAndSecretsSensor [textenterprise]
+11:27:22.058  DEBUG: Sensor EnterpriseTextAndSecretsSensor is allowed to analyze hidden files
+11:27:22.093  INFO: Available processors: 22
+11:27:22.093  INFO: Using 22 threads for analysis.
+11:27:22.095  DEBUG: Initializing SecretsStateContainer with specification loader.
+11:27:22.578  INFO: The property "sonar.tests" is not set. To improve the analysis accuracy, we categorize a file as a test file if any of the following is true:
+  * The filename starts with "test"
+  * The filename contains "test." or "tests."
+  * Any directory in the file path is named: "doc", "docs", "test", "tests", "mock" or "mocks"
+  * Any directory in the file path has a name ending in "test" or "tests"
+
+11:27:22.889  DEBUG: Initializing ChecksContainer with checks and trie construction.
+11:27:22.911  DEBUG: ChecksContainer initialized successfully with 18 checks without pre-filter and trie containing 463 patterns.
+11:27:22.914  INFO: Start fetching files for the text and secrets analysis
+11:27:22.956  DEBUG: Read the "C:\WINDOWS\System32\where.exe $PATH:git.exe" stdout in thread "pool-4-thread-1"
+11:27:23.1  DEBUG: Found git.exe at C:\Program Files\Git\cmd\git.exe
+11:27:23.189  DEBUG: Read the "C:\Program Files\Git\cmd\git.exe --version" stdout in thread "pool-4-thread-1"
+11:27:23.442  DEBUG: git --version returned: git version 2.47.0.windows.2
+11:27:23.452  INFO: Using Git CLI to retrieve dirty files
+11:27:23.469  DEBUG: Read the "C:\Program Files\Git\cmd\git.exe -C C:\Users\michal\source\repos\ConsoleApp106 status --untracked-files=all --porcelain" stdout in thread "pool-4-thread-1"
+11:27:23.612  DEBUG: Process [C:\Program Files\Git\cmd\git.exe, -C, C:\Users\michal\source\repos\ConsoleApp106, status, --untracked-files=all, --porcelain] exited with code 128
+11:27:23.613  DEBUG: Unable to retrieve git status
+11:27:23.613  WARNING: WARN: Retrieving only language associated files, make sure to run the analysis inside a git repository to make use of inclusions specified via "sonar.text.inclusions"
+11:27:23.614  INFO: Starting the text and secrets analysis
+11:27:23.617  INFO: 6 source files to be analyzed for the text and secrets analysis
+11:27:23.662  INFO: 6/6 source files have been analyzed for the text and secrets analysis
+11:27:23.662  DEBUG: Analyzed files for the text and secrets analysis: 6
+11:27:23.663  DEBUG: Unable to retrieve git status
+11:27:23.664  INFO: Start fetching files for the binary file analysis
+11:27:23.664  INFO: There are no files to be analyzed for the binary file analysis
+11:27:23.666  INFO: Sensor EnterpriseTextAndSecretsSensor [textenterprise] (done) | time=1612ms
+11:27:23.667  INFO: Sensor CSharpSecuritySensor [security]
+11:27:23.678  INFO: 27 taint analysis rules enabled.
+11:27:23.678  DEBUG: Enabled taint analysis rules: S2076, S2078, S2083, S2091, S2631, S3649, S5131, S5135, S5144, S5145, S5146, S5147, S5334, S5883, S6096, S6173, S6287, S6350, S6399, S6547, S6549, S6639, S6641, S6680, S6776, S7044, S7714
+11:27:23.679  DEBUG: Load type hierarchy and UCFGs: Starting
+11:27:23.679  DEBUG: Load type hierarchy: Starting
+11:27:23.679  DEBUG: Reading type hierarchy from: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\ucfg2\cs
+11:27:23.712  DEBUG: Read 1 type definitions
+11:27:23.713  DEBUG: Load type hierarchy: Time spent was 00:00:00.034
+11:27:23.714  DEBUG: Load UCFGs: Starting
+11:27:23.714  DEBUG: Reading UCFGs from: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\ucfg2\cs
+11:27:23.757  DEBUG: Loaded 2 ucfgs from 1 files(s) in [C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\ucfg2\cs]
+11:27:23.758  DEBUG: Load UCFGs: Time spent was 00:00:00.044
+11:27:23.759  DEBUG: Load type hierarchy and UCFGs: Time spent was 00:00:00.079
+11:27:23.76  INFO: Analyzing 2 UCFGs to detect vulnerabilities.
+11:27:23.761  DEBUG: Check cache: Starting
+11:27:23.761  DEBUG: Load cache: Starting
+11:27:23.762  DEBUG: Load cache: Time spent was 00:00:00.001
+11:27:23.763  DEBUG: Check cache: Time spent was 00:00:00.001
+11:27:23.764  DEBUG: Create runtime call graph: Starting
+11:27:23.764  DEBUG: Variable Type Analysis #1: Starting
+11:27:23.764  DEBUG: Create runtime type propagation graph: Starting
+11:27:23.765  DEBUG: Create runtime type propagation graph: Time spent was 00:00:00.002
+11:27:23.765  DEBUG: Run SCC (Tarjan) on 0 nodes: Starting
+11:27:23.766  DEBUG: Run SCC (Tarjan) on 0 nodes: Time spent was 00:00:00.000
+11:27:23.766  DEBUG: Tarjan found 0 strongly connected components
+11:27:23.767  DEBUG: Propagate runtime types to strongly connected components: Starting
+11:27:23.767  DEBUG: Propagate runtime types to strongly connected components: Time spent was 00:00:00.000
+11:27:23.767  DEBUG: Variable Type Analysis #1: Time spent was 00:00:00.004
+11:27:23.768  DEBUG: Variable Type Analysis #2: Starting
+11:27:23.768  DEBUG: Create runtime type propagation graph: Starting
+11:27:23.769  DEBUG: Create runtime type propagation graph: Time spent was 00:00:00.000
+11:27:23.769  DEBUG: Run SCC (Tarjan) on 0 nodes: Starting
+11:27:23.769  DEBUG: Run SCC (Tarjan) on 0 nodes: Time spent was 00:00:00.000
+11:27:23.77  DEBUG: Tarjan found 0 strongly connected components
+11:27:23.77  DEBUG: Propagate runtime types to strongly connected components: Starting
+11:27:23.771  DEBUG: Propagate runtime types to strongly connected components: Time spent was 00:00:00.000
+11:27:23.771  DEBUG: Variable Type Analysis #2: Time spent was 00:00:00.000
+11:27:23.771  DEBUG: Create runtime call graph: Time spent was 00:00:00.008
+11:27:23.772  DEBUG: Load config: Starting
+11:27:23.777  DEBUG: Refreshing resources in /config/roslyn.sonaranalyzer.security.cs/sources/
+11:27:23.908  DEBUG: Refreshing resources in /config/roslyn.sonaranalyzer.security.cs-advanced/sources/
+11:27:23.949  DEBUG: Loaded 621 sources.
+11:27:23.952  DEBUG: Refreshing resources in /config/roslyn.sonaranalyzer.security.cs/sanitizers/
+11:27:23.975  DEBUG: Loaded 103 sanitizers.
+11:27:23.977  DEBUG: Refreshing resources in /config/roslyn.sonaranalyzer.security.cs/validators/
+11:27:23.999  DEBUG: Loaded 74 validators.
+11:27:24  DEBUG: Refreshing resources in /config/roslyn.sonaranalyzer.security.cs/passthroughs/
+11:27:24.016  DEBUG: Refreshing resources in /config/roslyn.sonaranalyzer.security.cs-advanced/passthroughs/
+11:27:24.124  DEBUG: Loaded 16169 passthroughs.
+11:27:24.131  DEBUG: Loaded 0 collectionHandlers.
+11:27:24.132  DEBUG: Refreshing resources in /config/roslyn.sonaranalyzer.security.cs/sinks/
+11:27:24.206  DEBUG: Refreshing resources in /config/roslyn.sonaranalyzer.security.cs-advanced/sinks/
+11:27:24.338  DEBUG: Loaded 11909 sinks.
+11:27:24.342  DEBUG: Refreshing resources in /config/roslyn.sonaranalyzer.security.cs/encoders/
+11:27:24.352  DEBUG: Loaded 3 encoders.
+11:27:24.353  DEBUG: Refreshing resources in /config/roslyn.sonaranalyzer.security.cs/decoders/
+11:27:24.362  DEBUG: Loaded 4 decoders.
+11:27:25.209  DEBUG: Loaded 3584370 safe method ids hashes.
+11:27:25.224  DEBUG: Load config: Time spent was 00:00:01.455
+11:27:25.224  DEBUG: Compute entry points: Starting
+11:27:25.229  DEBUG: Compute entry points: Time spent was 00:00:00.006
+11:27:25.229  INFO: No entry points found.
+11:27:25.232  DEBUG: csharp security sensor: Time spent was 00:00:01.559
+11:27:25.235  INFO: csharp security sensor: Begin: 2026-02-17T10:27:23.673018Z, End: 2026-02-17T10:27:25.232822200Z, Duration: 00:00:01.559
+  Load type hierarchy and UCFGs: Begin: 2026-02-17T10:27:23.679016900Z, End: 2026-02-17T10:27:23.758365800Z, Duration: 00:00:00.079
+    Load type hierarchy: Begin: 2026-02-17T10:27:23.679016900Z, End: 2026-02-17T10:27:23.713405400Z, Duration: 00:00:00.034
+    Load UCFGs: Begin: 2026-02-17T10:27:23.713405400Z, End: 2026-02-17T10:27:23.758365800Z, Duration: 00:00:00.044
+  Check cache: Begin: 2026-02-17T10:27:23.758365800Z, End: 2026-02-17T10:27:23.759371500Z, Duration: 00:00:00.001
+    Load cache: Begin: 2026-02-17T10:27:23.758365800Z, End: 2026-02-17T10:27:23.759371500Z, Duration: 00:00:00.001
+  Create runtime call graph: Begin: 2026-02-17T10:27:23.759371500Z, End: 2026-02-17T10:27:23.767827900Z, Duration: 00:00:00.008
+    Variable Type Analysis #1: Begin: 2026-02-17T10:27:23.760369200Z, End: 2026-02-17T10:27:23.765053900Z, Duration: 00:00:00.004
+      Create runtime type propagation graph: Begin: 2026-02-17T10:27:23.761370700Z, End: 2026-02-17T10:27:23.764054900Z, Duration: 00:00:00.002
+      Run SCC (Tarjan) on 0 nodes: Begin: 2026-02-17T10:27:23.765053900Z, End: 2026-02-17T10:27:23.765053900Z, Duration: 00:00:00.000
+      Propagate runtime types to strongly connected components: Begin: 2026-02-17T10:27:23.765053900Z, End: 2026-02-17T10:27:23.765053900Z, Duration: 00:00:00.000
+    Variable Type Analysis #2: Begin: 2026-02-17T10:27:23.766326800Z, End: 2026-02-17T10:27:23.766326800Z, Duration: 00:00:00.000
+      Create runtime type propagation graph: Begin: 2026-02-17T10:27:23.766326800Z, End: 2026-02-17T10:27:23.766326800Z, Duration: 00:00:00.000
+      Run SCC (Tarjan) on 0 nodes: Begin: 2026-02-17T10:27:23.766326800Z, End: 2026-02-17T10:27:23.766326800Z, Duration: 00:00:00.000
+      Propagate runtime types to strongly connected components: Begin: 2026-02-17T10:27:23.766326800Z, End: 2026-02-17T10:27:23.766326800Z, Duration: 00:00:00.000
+  Load config: Begin: 2026-02-17T10:27:23.767827900Z, End: 2026-02-17T10:27:25.223823700Z, Duration: 00:00:01.455
+  Compute entry points: Begin: 2026-02-17T10:27:25.223823700Z, End: 2026-02-17T10:27:25.229883800Z, Duration: 00:00:00.006
+11:27:25.235  INFO: csharp security sensor peak memory: 468 MB
+11:27:25.236  DEBUG: Debug information:
+11:27:25.236  INFO: Sensor CSharpSecuritySensor [security] (done) | time=1569ms
+11:27:25.236  INFO: ------------- Run sensors on project
+11:27:25.455  DEBUG: 'C# Unit Test Results Import' skipped because of missing configuration requirements.
+Accessed configuration:
+- sonar.cs.vstest.reportsPaths: <empty>
+- sonar.cs.nunit.reportsPaths: <empty>
+- sonar.cs.dotcover.reportsPaths: <empty>
+- sonar.cs.ncover3.reportsPaths: <empty>
+- sonar.cs.xunit.reportsPaths: <empty>
+- sonar.cs.vscoveragexml.reportsPaths: coverage.xml
+- sonar.cs.opencover.reportsPaths: <empty>
+11:27:25.456  DEBUG: 'Generic Coverage Report' skipped because of missing configuration requirements.
+Accessed configuration:
+- sonar.cs.vstest.reportsPaths: <empty>
+- sonar.cs.nunit.reportsPaths: <empty>
+- sonar.cs.dotcover.reportsPaths: <empty>
+- sonar.coverageReportPaths: <empty>
+- sonar.cs.ncover3.reportsPaths: <empty>
+- sonar.cs.xunit.reportsPaths: <empty>
+- sonar.cs.vscoveragexml.reportsPaths: coverage.xml
+- sonar.cs.opencover.reportsPaths: <empty>
+11:27:25.456  DEBUG: 'Import external issues report from SARIF file.' skipped because of missing configuration requirements.
+Accessed configuration:
+- sonar.cs.vstest.reportsPaths: <empty>
+- sonar.cs.nunit.reportsPaths: <empty>
+- sonar.cs.dotcover.reportsPaths: <empty>
+- sonar.coverageReportPaths: <empty>
+- sonar.cs.ncover3.reportsPaths: <empty>
+- sonar.cs.xunit.reportsPaths: <empty>
+- sonar.cs.vscoveragexml.reportsPaths: coverage.xml
+- sonar.sarifReportPaths: <empty>
+- sonar.cs.opencover.reportsPaths: <empty>
+11:27:25.456  DEBUG: 'JavaArchitectureSensor' skipped because there is no related file in current project
+11:27:25.457  DEBUG: 'JsArchitectureSensor' skipped because there is no related file in current project
+11:27:25.457  DEBUG: 'TsArchitectureSensor' skipped because there is no related file in current project
+11:27:25.457  DEBUG: 'PythonArchitectureSensor' skipped because there is no related file in current project
+11:27:25.458  DEBUG: 'Java CPD Block Indexer' skipped because there is no related file in current project
+11:27:25.458  DEBUG: Sensors : C# Telemetry processor -> C# Telemetry Json processor -> C# -> Analysis Warnings import -> C# File Caching Sensor -> C# Tests Coverage Report Import -> CSharpArchitectureSensor -> Zero Coverage Sensor
+11:27:25.458  INFO: Sensor C# Telemetry processor [csharpenterprise]
+11:27:25.459  DEBUG: Found 1 telemetry messages reported by the analyzers.
+11:27:25.46  DEBUG: Aggregated 1 metrics.
+11:27:25.461  DEBUG: Adding metric: csharpenterprise.cs.language_version.csharp7_3=1
+11:27:25.461  DEBUG: Added 1 metrics.
+11:27:25.462  INFO: Sensor C# Telemetry processor [csharpenterprise] (done) | time=4ms
+11:27:25.462  INFO: Sensor C# Telemetry Json processor [csharpenterprise]
+11:27:25.462  DEBUG: Searching for telemetry json in C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out
+11:27:25.466  DEBUG: Found 15 telemetry messages.
+11:27:25.467  DEBUG: Adding metric: dotnetenterprise.s4net.params.sonar_cs_vscoveragexml_reportspaths.source=CLI
+11:27:25.468  DEBUG: Adding metric: dotnetenterprise.s4net.params.sonar_cs_vscoveragexml_reportspaths.value=relative
+11:27:25.468  DEBUG: Adding metric: dotnetenterprise.s4net.params.sonar_verbose.source=CLI
+11:27:25.468  DEBUG: Adding metric: dotnetenterprise.s4net.params.sonar_test_exclusions.source=CLI
+11:27:25.469  DEBUG: Adding metric: dotnetenterprise.s4net.serverInfo.product=SQ_Server
+11:27:25.469  DEBUG: Adding metric: dotnetenterprise.s4net.serverInfo.serverUrl=custom_url
+11:27:25.469  DEBUG: Adding metric: dotnetenterprise.s4net.serverInfo.version=2026.1.0.118544
+11:27:25.47  DEBUG: Adding metric: dotnetenterprise.s4net.jre.bootstrapping=Enabled
+11:27:25.47  DEBUG: Adding metric: dotnetenterprise.s4net.jre.download=CacheHit
+11:27:25.47  DEBUG: Adding metric: dotnetenterprise.s4net.scannerEngine.bootstrapping=Enabled
+11:27:25.47  DEBUG: Adding metric: dotnetenterprise.s4net.scannerEngine.download=CacheHit
+11:27:25.471  DEBUG: Adding metric: dotnetenterprise.s4net.endstep.legacyTFS=NotCalled
+11:27:25.471  DEBUG: Adding metric: dotnetenterprise.s4net.build.visual_studio_version=17.0
+11:27:25.471  DEBUG: Adding metric: dotnetenterprise.s4net.build.msbuild_version=17.14.23
+11:27:25.472  DEBUG: Adding metric: dotnetenterprise.s4net.build.target_framework_moniker._netframework_version_v4_7_2=1
+11:27:25.472  DEBUG: Added 15 metrics.
+11:27:25.472  INFO: Sensor C# Telemetry Json processor [csharpenterprise] (done) | time=6ms
+11:27:25.472  INFO: Sensor C# [csharpenterprise]
+11:27:25.474  INFO: Importing results from 8 proto files in 'C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\1\output-cs'
+11:27:25.479  WARNING: WARN: File 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\UnitTest1.cs' referenced by the protobuf 'TokenTypeInfo' does not exist in the analysis context
+11:27:25.481  WARNING: WARN: File 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\Properties\AssemblyInfo.cs' referenced by the protobuf 'TokenTypeInfo' does not exist in the analysis context
+11:27:25.484  WARNING: WARN: File 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\UnitTest1.cs' referenced by the protobuf 'SymbolReferenceInfo' does not exist in the analysis context
+11:27:25.484  WARNING: WARN: File 'C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\Properties\AssemblyInfo.cs' referenced by the protobuf 'SymbolReferenceInfo' does not exist in the analysis context
+11:27:25.484  INFO: Importing results from 8 proto files in 'C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\0\output-cs'
+11:27:25.579  DEBUG: Not enough content in 'ConsoleApp106/Program.cs' to have CPD blocks, it will not be part of the duplication detection
+11:27:25.595  INFO: Importing 2 Roslyn reports
+11:27:25.595  DEBUG: Processing Roslyn report: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\1\Issues.json
+11:27:25.61  DEBUG: Skipping issue CS0168, input file not found or excluded: C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\UnitTest1.cs
+11:27:25.61  DEBUG: Skipping issue CS0168, input file not found or excluded: C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\UnitTest1.cs
+11:27:25.611  DEBUG: Skipping issue S2699, input file not found or excluded: C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\UnitTest1.cs
+11:27:25.611  DEBUG: Processing Roslyn report: C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\0\Issues.json
+11:27:25.612  DEBUG: Adding normal issue S1118: C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\Program.cs
+11:27:25.621  DEBUG: Adding normal issue S1186: C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106\Program.cs
+11:27:25.622  INFO: Found 2 MSBuild C# projects: 1 MAIN project. 1 with no MAIN nor TEST files.
+11:27:25.623  INFO: Sensor C# [csharpenterprise] (done) | time=155ms
+11:27:25.623  INFO: Sensor Analysis Warnings import [csharpenterprise]
+11:27:25.624  DEBUG: Searching for analysis warnings in C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out
+11:27:25.626  INFO: Sensor Analysis Warnings import [csharpenterprise] (done) | time=3ms
+11:27:25.626  INFO: Sensor C# File Caching Sensor [csharpenterprise]
+11:27:25.626  DEBUG: Incremental PR analysis: Preparing to upload file hashes.
+11:27:25.626  DEBUG: Incremental PR analysis: basePathUri: file:///C:/Users/michal/source/repos/ConsoleApp106/
+11:27:25.627  DEBUG: Incremental PR analysis: Adding hash for 'ConsoleApp106/Program.cs' to the cache.
+11:27:25.63  DEBUG: Incremental PR analysis: Adding hash for 'ConsoleApp106/Properties/AssemblyInfo.cs' to the cache.
+11:27:25.63  INFO: Sensor C# File Caching Sensor [csharpenterprise] (done) | time=4ms
+11:27:25.631  INFO: Sensor C# Tests Coverage Report Import [csharpenterprise]
+11:27:25.631  DEBUG: Analyzing coverage with wildcardPatternFileProvider with base dir 'C:\Users\michal\source\repos\ConsoleApp106\.' and file separator '\'.
+11:27:25.632  DEBUG: Pattern matcher extracted prefix/absolute path 'C:\Users\michal\source\repos\ConsoleApp106\.\coverage.xml' from the given pattern 'coverage.xml'.
+11:27:25.632  DEBUG: Pattern matcher did not find any files matching the pattern 'coverage.xml'.
+11:27:25.632  WARNING: WARN: Could not find any coverage report file matching the pattern 'coverage.xml'. Troubleshooting guide: https://community.sonarsource.com/t/37151
+11:27:25.633  DEBUG: Analyzing coverage after aggregate found '0' coverage files.
+11:27:25.633  DEBUG: The total number of file count statistics is '0'.
+11:27:25.634  INFO: Sensor C# Tests Coverage Report Import [csharpenterprise] (done) | time=2ms
+11:27:25.634  INFO: Sensor CSharpArchitectureSensor [architecture]
+11:27:25.651  INFO: Architecture analysis is enabled with the following features: legacy
+11:27:25.653  DEBUG: SONAR_ARCHITECTURE_EXPORT_GRAPHS set to "false"
+11:27:25.654  DEBUG: SONAR_ARCHITECTURE_EXPORT_FLAVOR set to "false"
+11:27:25.654  DEBUG: SONAR_ARCHITECTURE_EXPORT_ISSUES set to "false"
+11:27:25.656  INFO: * Protobuf reading starting | memory total=592 | free=348 | used=243 (MB)
+11:27:25.657  INFO: * Reading SonarArchitecture UDG data from directory "C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\architecture\cs"
+11:27:25.658  INFO: * Directory does not exist: "C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\architecture\cs"
+11:27:25.659  INFO: * Protobuf reading complete | memory total=592 | free=348 | used=243 (MB)
+11:27:25.668  DEBUG: slice: running TopMostItemWithAncestrySlicer
+11:27:25.668  DEBUG: slice: addAcceptableItems 0
+11:27:25.669  DEBUG: slice: addEdgesFrom 0
+11:27:25.813  INFO: * Build architecture.graph.cs.namespace_graph.default_perspective hierarchy graph complete (filtered=false) | memory total=592 | free=340 | used=251 (MB)
+11:27:25.813  DEBUG: slice: running TopMostItemWithAncestrySlicer
+11:27:25.814  DEBUG: slice: addAcceptableItems 0
+11:27:25.815  DEBUG: slice: addEdgesFrom 0
+11:27:25.823  DEBUG: Performing report to DATACENTER
+11:27:25.824  INFO: Sensor CSharpArchitectureSensor [architecture] (done) | time=191ms
+11:27:25.826  INFO: Sensor Zero Coverage Sensor
+11:27:25.826  INFO: Sensor Zero Coverage Sensor (done) | time=1ms
+11:27:25.826  INFO: ------------- Gather SCA dependencies on project
+11:27:25.838  INFO: Dependency analysis disabled for this project
+11:27:25.843  INFO: SCM Publisher No SCM system was detected. You can use the 'sonar.scm.provider' property to explicitly specify it.
+11:27:25.848  INFO: CPD Executor 1 file had no CPD blocks
+11:27:25.85  INFO: CPD Executor Calculating CPD for 1 file
+11:27:25.85  DEBUG: Detection of duplications for C:/Users/michal/source/repos/ConsoleApp106/ConsoleApp106/Properties/AssemblyInfo.cs
+11:27:25.859  INFO: CPD Executor CPD calculation finished (done) | time=10ms
+11:27:26.003  INFO: Analysis report generated in 135ms, dir size=456.2 kB
+11:27:26.085  INFO: Analysis report compressed in 82ms, zip size=53.3 kB
+11:27:26.086  INFO: Analysis report generated in C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\.sonar\scanner-report
+11:27:26.086  DEBUG: Upload report
+11:27:26.094  DEBUG: --> POST http://l:20261/api/ce/submit?projectKey=ConsoleApp106 (53468-byte body)
+11:27:26.153  DEBUG: <-- 200 http://l:20261/api/ce/submit?projectKey=ConsoleApp106 (59ms, 76-byte body)
+11:27:26.156  INFO: Analysis report uploaded in 71ms
+11:27:26.158  DEBUG: Report metadata written to C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\.sonar\report-task.txt
+11:27:26.159  INFO: ANALYSIS SUCCESSFUL, you can find the results at: http://l:20261/dashboard?id=ConsoleApp106
+11:27:26.159  INFO: Note that you will be able to access the updated dashboard once the server has processed the submitted analysis report
+11:27:26.159  INFO: More about the report processing at http://l:20261/api/ce/task?id=30f0d32f-b423-4321-836f-84d9df845579
+11:27:26.161  DEBUG: Post-jobs : Forbidden Configuration Breaker -> Quality Gate Breaker
+11:27:26.162  INFO: Executing post-job 'Forbidden Configuration Breaker'
+11:27:26.162  INFO: Executing post-job 'Quality Gate Breaker'
+11:27:26.163  DEBUG: Loading report task properties from C:\Users\michal\source\repos\ConsoleApp106\.sonarqube\out\.sonar\report-task.txt
+11:27:26.352  INFO: Waiting for report processing to complete...
+11:27:36.389  DEBUG: Requesting quality gate status for analysisId f8103cf9-3059-4311-a4f8-8f6b709fa47a
+11:27:36.424  INFO: Quality gate status: OK
+11:27:36.432  INFO: Analysis total time: 17.394 s
+11:27:36.435  INFO: SonarScanner Engine completed successfully
+11:27:36.465  DEBUG: Cleanup org.eclipse.jgit.util.FS$FileStoreAttributes$$Lambda/0x00000282132cdcd8@21422231 during JVM shutdown
+11:27:37.025  Process returned exit code 0
+11:27:37.027  The scanner engine has finished successfully
+11:27:37.029  Post-processing succeeded.

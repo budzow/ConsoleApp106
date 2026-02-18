@@ -1,0 +1,7 @@
+﻿C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\UnitTest1.cs
+C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\Properties\AssemblyInfo.cs
+C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\_common\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+C:\Users\michal\source\repos\ConsoleApp106\packages\MSTest.TestAdapter.2.2.10\build\net46\Microsoft.TestPlatform.AdapterUtilities.dll
+C:\Users\michal\source\repos\ConsoleApp106\ConsoleApp106Test\packages.config
